@@ -13,8 +13,8 @@ def main():
  state=json.loads((ROOT/'.build/cv/source-state.json').read_text())
  for name,value in state['sources'].items():
   assert digest(ROOT/name)==value,f'Rebuild and render CVs after editing {name}'
- folder=ROOT/'assets/cv'/config['release']
- manifest={'release':config['release'],'sources':state['sources'],
+ folder=ROOT/'assets/cv'/config['release']/config.get('edition','')
+ manifest={'release':config['release'],'edition':config.get('edition',''),'sources':state['sources'],
   'record_ids':{g:[r['id'] for r in DATA[g]] for g in ['research','publications','projects','education','career','teaching']},
   'selected_resources':config['selected_resources'],'documents':{}}
  for lang in ['vi','en']:

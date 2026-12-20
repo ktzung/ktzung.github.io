@@ -15,7 +15,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from build_site import Site, DATA, EN, BASE, ORCID, SCHOLAR, ROOT
 
 CONFIG = json.loads((ROOT / 'data/cv.json').read_text())
-OUT = ROOT / 'assets/cv' / CONFIG['release']
+OUT = ROOT / 'assets/cv' / CONFIG['release'] / CONFIG.get('edition','')
 NAVY, TEAL, GRAY = '203D55', '28756F', '52616B'
 LABELS = {
  'vi': {
@@ -26,7 +26,9 @@ LABELS = {
   'pub_older':'Công bố khoa học: 2011–2020', 'projects':'Đề tài nghiên cứu',
   'resources':'Học liệu và phần mềm giáo dục tiêu biểu',
   'resources_note':'{selected} sản phẩm tiêu biểu; danh mục đầy đủ gồm {total} học liệu được cập nhật tại:',
-  'bibliography':'Thông tin thư mục theo hồ sơ hiện tại. Các mục chưa có danh sách tác giả được giữ theo dữ liệu đã cung cấp.',
+  'bibliography':'Tên bài giữ theo bản gốc; tên tiếng Anh bổ sung chỉ lấy từ nhà xuất bản. Liên kết nguồn đính kèm các mục đã đối chiếu; mục còn chờ nguồn sơ cấp được ghi “Theo hồ sơ hiện có”.',
+  'source':'Bản ghi nguồn', 'supplied':'Theo hồ sơ hiện có', 'official_english':'Tên tiếng Anh trong tóm tắt của nhà xuất bản; bài viết bằng tiếng Việt:',
+  'online':'Trực tuyến: {date}; năm theo số tạp chí: {year}.',
   'continued':'(tiếp theo)', 'updated':'Cập nhật', 'page':'Trang',
   'address':'175 Tây Sơn, phường Kim Liên, Hà Nội',
   'part2':'Nghiên cứu và giảng dạy', 'count':'{publications} công trình; {projects} đề tài nghiên cứu',
@@ -39,7 +41,9 @@ LABELS = {
   'pub_recent':'Publications: 2024–2026', 'pub_older':'Publications: 2011–2020',
   'projects':'Research projects', 'resources':'Selected educational resources and software',
   'resources_note':'{selected} selected resources; the complete catalogue of {total} resources is available at:',
-  'bibliography':'Bibliographic information follows the current profile. Author lists are included where supplied. Original titles and venues are retained for citation; English title translations are provided for reference.',
+  'bibliography':'Titles follow the original publication or the publisher’s English title. Source links identify matched records. Entries awaiting a primary source are marked “Supplied profile record” and retain their original Vietnamese titles.',
+  'source':'Source record', 'supplied':'Supplied profile record', 'official_english':'English title in the publisher’s abstract; the paper is in Vietnamese:',
+  'online':'First online: {date}; journal issue year: {year}.',
   'continued':'(continued)', 'updated':'Updated', 'page':'Page',
   'address':'175 Tay Son, Kim Lien Ward, Hanoi, Vietnam',
   'part2':'Research and teaching', 'count':'{publications} publications; {projects} research projects',
@@ -81,15 +85,22 @@ def entry(doc, title, lines, label=None):
   para(doc,line,after=7 if i==len(lines)-1 else 2,size=11,keep=i<len(lines)-1)
 
 def publication(doc, record, original, number, lang):
- # Always preserve the exact supplied bibliographic entry, including sparse older records.
+ # Use the canonical published title. Additional English titles need publisher evidence.
  para(doc,f'[{number:02d}]  {original["title"]}',after=2,size=11,bold=True,keep=True)
  if lang=='en' and original['title']!=record['title']:
+  para(doc,LABELS[lang]['official_english'],after=1,size=9,color=GRAY,keep=True)
   para(doc,record['title'],after=2,size=10.5,color=GRAY,italic=True,keep=True)
  if original['authors']:
   p=para(doc,after=2,size=10.5,keep=True)
-  pieces=re.split(r'(Tuan-Dung Kieu|Kieu Tuan Dung)',original['authors'])
-  for s in pieces: style_run(p.add_run(s),10.5,s in ['Tuan-Dung Kieu','Kieu Tuan Dung'])
- para(doc,f'{original["year"]}. {original["venue"]}',after=12,size=10.5)
+  names=['Tuan-Dung Kieu','Kieu Tuan Dung','Tuan Dung Kieu','Kiều Tuấn Dũng']
+  pieces=re.split('('+'|'.join(map(re.escape,names))+')',original['authors'])
+  for s in pieces: style_run(p.add_run(s),10.5,s in names)
+ para(doc,f'{original["year"]}. {original["venue"]}',after=2,size=10.5,keep=True)
+ if original.get('published_online'):para(doc,LABELS[lang]['online'].format(date=original['published_online'],year=original['year']),after=2,size=9,color=GRAY,keep=True)
+ p=para(doc,after=10,size=9,color=GRAY)
+ if original.get('doi'):link(p,'DOI: '+original['doi'],'https://doi.org/'+original['doi'],9)
+ elif original.get('url'):link(p,LABELS[lang]['source'],original['url'],9)
+ else:style_run(p.add_run(LABELS[lang]['supplied']),9,color=GRAY)
 
 def create(lang):
  site=Site(lang); tr=LABELS[lang]; profile=DATA if lang=='vi' else EN
@@ -163,8 +174,11 @@ def create(lang):
  para(doc,tr['bibliography'],after=12,size=10,color=GRAY)
  p=para(doc,after=14); link(p,'Google Scholar',SCHOLAR+lang); p.add_run('    '); link(p,'ORCID',ORCID)
  for n,r in enumerate(site.rows['publications'][:5],1): publication(doc,r,site.original[r['id']],n,lang)
- heading(doc,tr['pub_older'],True)
- for n,r in enumerate(site.rows['publications'][5:],6): publication(doc,r,site.original[r['id']],n,lang)
+ for start,end in [(5,11),(11,len(site.rows['publications']))]:
+  group=site.rows['publications'][start:end]
+  years=[r['year'] for r in group]
+  heading(doc,tr['pub_older'].split(':')[0]+': '+min(years)+'–'+max(years),True)
+  for n,r in enumerate(group,start+1):publication(doc,r,site.original[r['id']],n,lang)
 
  heading(doc,tr['projects'],True)
  projects=sorted(site.rows['projects'],key=lambda p:max(re.findall(r'20\d\d',p['meta']) or ['0']),reverse=True)
@@ -190,7 +204,7 @@ def create(lang):
 if __name__=='__main__':
  for lang in ['vi','en']: create(lang)
  from hashlib import sha256
- source_files=['data/profile.json','data/profile.en.json','data/cv.json','scripts/build_cv.py']
+ source_files=['data/profile.json','data/profile.en.json','data/cv.json','data/publication-verification.json','scripts/build_cv.py']
  state={'sources':{name:sha256((ROOT/name).read_bytes()).hexdigest() for name in source_files},
         'docx':{lang:sha256((OUT/f'kieu-tuan-dung-academic-cv-{lang}.docx').read_bytes()).hexdigest() for lang in ['vi','en']}}
  (ROOT/'.build/cv').mkdir(parents=True,exist_ok=True)

@@ -110,68 +110,68 @@
   },
   "publications": {
     "pub-01": {
-      "title": "FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift",
-      "venue": "Proceedings of the 2026 National Workshop on Artificial Intelligence (FJCAI 2026), No. 1, p. 31 · ISBN 978-604-45-2586-0"
+      "title": "FedWHB: Federated learning with weight and hybrid batch normalization under concept drift",
+      "venue": "Proceedings of The FISU Joint Conference on Artificial Intelligence 2026 (FJCAI 2026); ISBN 978-604-45-2586-0"
     },
     "pub-02": {
       "title": "FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation",
-      "venue": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218"
+      "venue": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, 12(3), 2025; ISSN 2410-0218"
     },
     "pub-03": {
       "title": "BrainFL: Federated learning for brain diseases classification",
-      "venue": "Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043"
+      "venue": "Journal of Military Science and Technology, No. CSCE9, pp. 101–110; ISSN 1859-1043"
     },
     "pub-04": {
       "title": "FedDC: Label Noise Correction With Dynamic Clients for Federated Learning",
-      "venue": "IEEE Internet of Things Journal · ISSN 2327-4662"
+      "venue": "IEEE Internet of Things Journal, 12(8), pp. 10266–10277; ISSN 2327-4662"
     },
     "pub-05": {
-      "title": "Skeleton-based student activities recognition from classroom videos",
-      "venue": "Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9"
+      "title": "Skeleton-Based Student Activities Recognition from Classroom Videos",
+      "venue": "Advances in Information and Communication Technology (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, pp. 292–299, Springer, 2024; ISBN 978-3-031-50818-9"
     },
     "pub-06": {
-      "title": "Improving Vietnamese speech recognition accuracy on DeepSpeech using the KenLM language model",
-      "venue": "23rd National Workshop on Selected Issues in Information Technology and Communications (2020)"
+      "title": "Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM",
+      "venue": "Hội thảo Quốc gia lần thứ XXIII: Một số vấn đề chọn lọc của CNTT và Truyền thông (2020)"
     },
     "pub-07": {
-      "title": "Enhancing remote-sensing image quality using semi-supervised fuzzy clustering",
-      "venue": "FAIR 2019, 12th National Science and Technology Conference · ISBN 978-604-357-201-8"
+      "title": "IMPROVING THE QUALITY OF MULTISPECTRAL IMAGES USING SEMI-SUPERVISED FUZZY CLUSTERING",
+      "venue": "Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)"
     },
     "pub-08": {
-      "title": "Using machine learning to support hydraulic and hydrological interpretation in the Bac Hung Hai system",
-      "venue": "FAIR 2019, 12th National Science and Technology Conference"
+      "title": "USING MACHINE LEARNING MODELS TO SUPPORT THE FORECAST OF HYDRAULIC, HYDROLOGY FORECAST ON BAC HUNG HAI",
+      "venue": "Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)"
     },
     "pub-09": {
-      "title": "Integrating programming teaching and learning tools into Moodle",
-      "venue": "2019 Annual Scientific Conference — Thuyloi University"
+      "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
+      "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi"
     },
     "pub-10": {
-      "title": "An efficient data transmission solution for IoT-based irrigation systems",
-      "venue": "2018 Annual Scientific Conference — Thuyloi University"
+      "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
+      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi"
     },
     "pub-11": {
-      "title": "Building a collaborative research system through data and computing-resource sharing",
-      "venue": "2018 Annual Scientific Conference — Thuyloi University"
+      "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
+      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi"
     },
     "pub-12": {
-      "title": "A learning and English certification examination system at Thuyloi University",
-      "venue": "2017 Annual Scientific Conference — Thuyloi University"
+      "title": "Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi",
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2017, Trường Đại học Thủy lợi, tr. 141"
     },
     "pub-13": {
-      "title": "Discovering relations in biological data to reconstruct metabolic networks",
-      "venue": "2017 Annual Scientific Conference — Thuyloi University"
+      "title": "Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất",
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2017, Trường Đại học Thủy lợi, tr. 144"
     },
     "pub-14": {
-      "title": "Scheduling workflow execution in cloud computing",
-      "venue": "16th National Workshop on Selected Issues in Information Technology and Communications (2013), pp. 285–290"
+      "title": "Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán",
+      "venue": "Hội thảo Quốc gia lần thứ XVI: Một số vấn đề chọn lọc của CNTT và Truyền thông (2013), tr. 285–290"
     },
     "pub-15": {
-      "title": "The workflow scheduling problem in cloud computing",
-      "venue": "Journal of Science — Hanoi National University of Education (2013)"
+      "title": "Bài toán lập lịch Workflow trong môi trường Điện toán đám mây",
+      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)"
     },
     "pub-16": {
-      "title": "Black-hole attacks and countermeasures in wireless mesh networks",
-      "venue": "Journal of Science — Hanoi National University of Education (2011)"
+      "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
+      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)"
     }
   },
   "resources": {
@@ -367,19 +367,19 @@
   "_source_hashes": {
     "profile": "36a561d05d431afb5aa1531b4804fa260a2628bb8bdf538e1153cd7834d4e4f0",
     "records": {
-      "pub-01": "1ded3a1e143e69ecfb091fef71a1eff4a3638f37928bc43aac6eae37eccac6c4",
-      "pub-02": "b46bf06a19108e2ee2ed26c2ba31f4dac2af4870354111f6bfcbd62d2f8a1efb",
-      "pub-03": "68acce3ea0acaecca120ac8288c25163fd8a88ee7ab63e4754d30ead75ae2c38",
-      "pub-04": "a7b70310a5fe3e387dd40819d97390c5683403c2335b6b7cf3989e5e281d113c",
-      "pub-05": "d299f48927f8c08f7578420ea1be2edb99895c42ecaac08e1587de7bdd0f6faa",
+      "pub-01": "50005b5cf755ad59457e8074b318cc8b3123d0d9de83cc63a21ba6627a411453",
+      "pub-02": "9158f82873254e8157a35e7856998a0621a2dfaf8e0194ea771e29ae1bfdef6d",
+      "pub-03": "3e6f00c68814c31708c57a32e5cfd629a60d744155f503fadfd22ae979f59967",
+      "pub-04": "7b3c3e676f9b4effd2c3f3834918d404da7fb828c151c26203acb6896bae86c0",
+      "pub-05": "557ec498b326fc6223d758de0578f43ea9091d14fba7fc9e6cf513737c406887",
       "pub-06": "c754f877a08b77fd395e79fc5b9faa1b2863cd339d909d97ce6f47ff8ed1d87e",
-      "pub-07": "d8400eb6bb7a97345eeaefa6d8b7dcd54296fe43e07890191c10eb7a75ecc3a3",
-      "pub-08": "84b7ccaa8dfebb747df6fef642e604aa9b092d3185a61b5f879fe4df9015fbc1",
+      "pub-07": "ffc86e75a939022a6ad16f54b8d9b6ad9898ba278697c53b303c7a1a07ad26ea",
+      "pub-08": "64e90661e092e63543113f341acd147ce42c62354ea7c120243af7fb7659471a",
       "pub-09": "8e36d1d94372232f8d98993a8c6c3ce8830b6706ed0b0256a8af1a83d07be505",
       "pub-10": "5f703246cad303c8eb7f99c945d92ac4f768b8bc9f061179f644cf460acb695d",
       "pub-11": "bfce431b30f9ee24b58cef27c9ceff7725be0392892fb5579fb73f9e84fa65a5",
-      "pub-12": "fd327eaf110dc0472609b129fdfc0c5223bfd4d659bf23ce821bef6afab7036e",
-      "pub-13": "3098a5820863213b1d605bf07af1fc1fcc1ea6270ca6b4327dc3d9edd0977313",
+      "pub-12": "d969e721acfab5a51c99f389af699c50141c98d62b0d34d96ac0d2429d0f5aa7",
+      "pub-13": "d629ae2470b08eda91caf5264634bed5c6f7a48c1c04dfb2828e1c453bd2ce53",
       "pub-14": "8e809950114193a17b506846922b333530346a071f456e1b9bb8db4a6dd2aa9d",
       "pub-15": "8a10199cb57e53501afdfed59b2bd785973e87f126a4df64a3da27b76b235a30",
       "pub-16": "0ecdec11e989cfa4bf54062c9708455a1bc6f6185e351f927c804a0ed8936938",

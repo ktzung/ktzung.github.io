@@ -132,8 +132,8 @@
     "en": "Publications listed by year. The Google Scholar profile provides citation information and links to the papers."
   },
   "publication_translation_note": {
-    "vi": "",
-    "en": "English translations of Vietnamese titles and venues are provided for reference. Original bibliographic entries are retained for citation."
+    "vi": "Tên công trình giữ theo bản gốc hoặc tên tiếng Anh do nhà xuất bản cung cấp; không tự dịch tên bài và nơi công bố.",
+    "en": "Titles use the original publication or an English title printed by the publisher. Bibliographic titles and venue names are not freely translated."
   },
   "scholar_profile": {
     "vi": "Hồ sơ Google Scholar",
@@ -472,8 +472,8 @@
     "en": "Download {language} CV as {format}"
   },
   "cv_note": {
-    "vi": "Bản tiếng Anh giữ tên và nơi công bố gốc, kèm bản dịch tên công trình tiếng Việt để thuận tiện tra cứu.",
-    "en": "The English CV retains original publication titles and venues, with English translations of Vietnamese titles for reference."
+    "vi": "Ưu tiên tên gốc và tên tiếng Anh do nhà xuất bản cung cấp. Những mục chưa đủ nguồn giữ theo hồ sơ và được ghi rõ.",
+    "en": "Original titles and publisher-supplied English titles are used. Entries awaiting primary sources retain supplied information and are marked."
   },
   "cv_fallback": {
     "vi": "Chọn một trang để mở PDF ở trang tương ứng. Khi tắt JavaScript, toàn bộ trang xem trước vẫn hiển thị.",
@@ -482,5 +482,37 @@
   "cv_cover_alt": {
     "vi": "Trang đầu CV bản {language}",
     "en": "First page of the {language} CV"
+  },
+  "publication_language_en": {
+    "vi": "Bài tiếng Anh",
+    "en": "Paper in English"
+  },
+  "publication_language_vi": {
+    "vi": "Bài tiếng Việt",
+    "en": "Paper in Vietnamese"
+  },
+  "publication_source": {
+    "vi": "Bản ghi nguồn",
+    "en": "Source record"
+  },
+  "publication_profile_only": {
+    "vi": "Theo hồ sơ hiện có",
+    "en": "Supplied profile record"
+  },
+  "publication_english_abstract": {
+    "vi": "Tên tiếng Anh từ tóm tắt của nhà xuất bản; bài viết bằng tiếng Việt.",
+    "en": "English title from the publisher’s abstract; the paper is in Vietnamese."
+  },
+  "publication_online_date": {
+    "vi": "Trực tuyến: {date}; năm trích dẫn theo số tạp chí: {year}.",
+    "en": "First online: {date}; citation year follows the journal issue: {year}."
+  },
+  "cv_previous": {
+    "vi": "Tải bộ CV trước khi đối chiếu",
+    "en": "Download the earlier CV edition"
+  },
+  "publication_audit": {
+    "vi": "Ghi chú đối chiếu thư mục",
+    "en": "Bibliographic verification notes"
   }
 }

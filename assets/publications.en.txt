@@ -3,93 +3,110 @@ PUBLICATION LIST · TUAN-DUNG KIEU
 Profile source: https://ktzung.github.io/en/
 Google Scholar: https://scholar.google.com/citations?user=Eigw3noAAAAJ&hl=en
 
-English translations of Vietnamese titles and venues are provided for reference. Original bibliographic entries are retained for citation.
+Titles use the original publication or an English title printed by the publisher. Bibliographic titles and venue names are not freely translated.
 
-2026 · FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift
-Tuan-Dung Kieu, Trung-Kien Tran, Thi-Lan Le, Thanh-Hai Tran
-Proceedings of the 2026 National Workshop on Artificial Intelligence (FJCAI 2026), No. 1, p. 31 · ISBN 978-604-45-2586-0
-Original bibliographic entry:
-FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift
-Kỷ yếu Hội thảo Quốc gia về Trí tuệ Nhân tạo 2026 (FJCAI 2026), Số 1, tr. 31 · ISBN 978-604-45-2586-0
+2026 · FedWHB: Federated learning with weight and hybrid batch normalization under concept drift
+Tuan Dung Kieu, Trung Kien Tran, Thi Lan Le, Thanh Hai Tran
+Proceedings of The FISU Joint Conference on Artificial Intelligence 2026 (FJCAI 2026); ISBN 978-604-45-2586-0
+Paper in English
+Source record: https://fjcai.ctu.edu.vn/accepted-paper
 
 2025 · FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation
-Tuan-Dung Kieu, Charles Fonbonne, Trung-Kien Tran, Thi Lan Le, Hai Vu, Huu Thanh Nguyen, Thanh-Hai Tran
-EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218
+Tuan Dung Kieu, Charles Fonbonne, Trung-Kien Tran, Thi-Lan Le, Hai Vu, Huu-Thanh Nguyen, Thanh-Hai Tran
+EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, 12(3), 2025; ISSN 2410-0218
+Paper in English
+DOI: https://doi.org/10.4108/eetinis.v12i3.8720
+Source record: https://eudl.eu/doi/10.4108/eetinis.v12i3.8720
 
 2025 · BrainFL: Federated learning for brain diseases classification
 Kieu Tuan Dung, Tran Ha Phuong, Tran Trung Kien, Le Thi Lan, Tran Thanh Hai
-Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043
+Journal of Military Science and Technology, No. CSCE9, pp. 101–110; ISSN 1859-1043
+Paper in English
+DOI: https://doi.org/10.54939/1859-1043.j.mst.CSCE9.2025.101-110
+Source record: https://jmst.mod.gov.vn/index.php/csce/article/view/1851
 
-2024 · FedDC: Label Noise Correction With Dynamic Clients for Federated Learning
+2025 · FedDC: Label Noise Correction With Dynamic Clients for Federated Learning
 Thanh-Trung Giap, Tuan-Dung Kieu, Thi-Lan Le, Thanh-Hai Tran
-IEEE Internet of Things Journal · ISSN 2327-4662
+IEEE Internet of Things Journal, 12(8), pp. 10266–10277; ISSN 2327-4662
+Paper in English
+DOI: https://doi.org/10.1109/JIOT.2024.3509962
+Source record: https://ieeexplore.ieee.org/document/10772240/
+First online: 2024-12-02; citation year follows the journal issue: 2025.
 
-2024 · Skeleton-based student activities recognition from classroom videos
-Phuong-Dung Nguyen, Xuan-Vuong Le, Viet-Duc Le, Huu-Linh Nguyen, NgocTrang-Le, Tuan-Dung Kieu, Thanh-Hai Tran, Huu-Quynh Nguyen, Thi-Lan Le
-Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9
+2024 · Skeleton-Based Student Activities Recognition from Classroom Videos
+Phuong-Dung Nguyen, Xuan-Vuong Le, Viet-Duc Le, Huu-Linh Nguyen, Ngoc-Trang Le, Tuan-Dung Kieu, Thanh-Hai Tran, Huu-Quynh Nguyen, Thi-Lan Le
+Advances in Information and Communication Technology (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, pp. 292–299, Springer, 2024; ISBN 978-3-031-50818-9
+Paper in English
+DOI: https://doi.org/10.1007/978-3-031-50818-9_32
+Source record: https://link.springer.com/chapter/10.1007/978-3-031-50818-9_32
 
-2020 · Improving Vietnamese speech recognition accuracy on DeepSpeech using the KenLM language model
-23rd National Workshop on Selected Issues in Information Technology and Communications (2020)
-Original bibliographic entry:
-Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM
+2020 · Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM
+Đỗ Oanh Cường, Trần Giang Sơn, Lương Chi Mai, Nguyễn Huy Đức, Kiều Tuấn Dũng, Nguyễn Văn Nam
 Hội thảo Quốc gia lần thứ XXIII: Một số vấn đề chọn lọc của CNTT và Truyền thông (2020)
+Paper in Vietnamese
+Source record: https://hoithaoquocgiacntt.ac.vn/news-2020-hoi-thao-quoc-gia-cong-nghe-thong-tin-truyen-thong-ioit-vien-cong-nghe-thong-tin-dai-hoc-ha-long.html
 
-2019 · Enhancing remote-sensing image quality using semi-supervised fuzzy clustering
-FAIR 2019, 12th National Science and Technology Conference · ISBN 978-604-357-201-8
+2019 · IMPROVING THE QUALITY OF MULTISPECTRAL IMAGES USING SEMI-SUPERVISED FUZZY CLUSTERING
+Nguyễn Tu Trung, Trần Mạnh Tuấn, Đặng Thị Thu Hiền, Nguyễn Huy Đức, Kiều Tuấn Dũng, Nguyễn Văn Nam, Đỗ Oanh Cường
+Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)
 Original bibliographic entry:
 Nâng cao chất lượng ảnh viễn thám dựa trên phân cụm bán giám sát mờ
-Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019) · ISBN 978-604-357-201-8
+Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)
+Paper in Vietnamese
+English title from the publisher’s abstract; the paper is in Vietnamese.
+DOI: https://doi.org/10.15625/vap.2019.00042
+Source record: https://vap.ac.vn/Portals/0/TuyenTap/2020/4/18/fa7f0835392b41f4a4751e1593be09f5/43-35.pdf
 
-2019 · Using machine learning to support hydraulic and hydrological interpretation in the Bac Hung Hai system
-FAIR 2019, 12th National Science and Technology Conference
+2019 · USING MACHINE LEARNING MODELS TO SUPPORT THE FORECAST OF HYDRAULIC, HYDROLOGY FORECAST ON BAC HUNG HAI
+Nguyễn Văn Nam, Trần Mạnh Tuấn, Đặng Thị Thu Hiền, Nguyễn Huy Đức, Kiều Tuấn Dũng, Đỗ Oanh Cường, Nguyễn Tu Trung
+Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)
 Original bibliographic entry:
 Sử dụng mô hình học máy trong hỗ trợ diễn đoán thủy lực, thủy văn trên hệ thống Bắc Hưng Hải
-Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019)
+Kỷ yếu Hội nghị KHCN Quốc gia lần thứ XII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)
+Paper in Vietnamese
+English title from the publisher’s abstract; the paper is in Vietnamese.
+DOI: https://doi.org/10.15625/vap.2019.00055
+Source record: https://vap.ac.vn/Portals/0/TuyenTap/2020/4/18/fa7f0835392b41f4a4751e1593be09f5/56-36.pdf
 
-2019 · Integrating programming teaching and learning tools into Moodle
-2019 Annual Scientific Conference — Thuyloi University
-Original bibliographic entry:
-Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle
+2019 · Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle
 Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi
+Paper in Vietnamese
+Supplied profile record
 
-2018 · An efficient data transmission solution for IoT-based irrigation systems
-2018 Annual Scientific Conference — Thuyloi University
-Original bibliographic entry:
-Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới
+2018 · Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới
 Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+Paper in Vietnamese
+Supplied profile record
 
-2018 · Building a collaborative research system through data and computing-resource sharing
-2018 Annual Scientific Conference — Thuyloi University
-Original bibliographic entry:
-Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán
+2018 · Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán
 Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+Paper in Vietnamese
+Supplied profile record
 
-2017 · A learning and English certification examination system at Thuyloi University
-2017 Annual Scientific Conference — Thuyloi University
-Original bibliographic entry:
-Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi
-Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi
+2017 · Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi
+Kiều Tuấn Dũng, Nguyễn Quỳnh Diệp
+Tuyển tập Hội nghị Khoa học thường niên năm 2017, Trường Đại học Thủy lợi, tr. 141
+Paper in Vietnamese
+Source record: https://hoithaokhcn.tlu.edu.vn/Portals/7/2017/TuyenTap/000MucLuc.pdf
 
-2017 · Discovering relations in biological data to reconstruct metabolic networks
-2017 Annual Scientific Conference — Thuyloi University
-Original bibliographic entry:
-Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất
-Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi
+2017 · Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất
+Nguyễn Quỳnh Diệp, Kiều Tuấn Dũng
+Tuyển tập Hội nghị Khoa học thường niên năm 2017, Trường Đại học Thủy lợi, tr. 144
+Paper in Vietnamese
+Source record: https://hoithaokhcn.tlu.edu.vn/Portals/7/2017/TuyenTap/000MucLuc.pdf
 
-2013 · Scheduling workflow execution in cloud computing
-16th National Workshop on Selected Issues in Information Technology and Communications (2013), pp. 285–290
-Original bibliographic entry:
-Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán
+2013 · Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán
+Phan Thanh Toàn, Kiều Tuấn Dũng, Nguyễn Thế Lộc, Nguyễn Doãn Cường
 Hội thảo Quốc gia lần thứ XVI: Một số vấn đề chọn lọc của CNTT và Truyền thông (2013), tr. 285–290
+Paper in Vietnamese
+Source record: https://hoithaoquocgiacntt.ac.vn/data/Hoithao%4016_2013_Kyyeu_Mucluc.pdf
 
-2013 · The workflow scheduling problem in cloud computing
-Journal of Science — Hanoi National University of Education (2013)
-Original bibliographic entry:
-Bài toán lập lịch Workflow trong môi trường Điện toán đám mây
+2013 · Bài toán lập lịch Workflow trong môi trường Điện toán đám mây
 Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)
+Paper in Vietnamese
+Supplied profile record
 
-2011 · Black-hole attacks and countermeasures in wireless mesh networks
-Journal of Science — Hanoi National University of Education (2011)
-Original bibliographic entry:
-Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh
+2011 · Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh
 Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)
+Paper in Vietnamese
+Supplied profile record

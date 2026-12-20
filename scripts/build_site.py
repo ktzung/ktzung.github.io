@@ -7,8 +7,9 @@ ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'data/profile.json').read_text())
 EN=json.loads((ROOT/'data/profile.en.json').read_text())
 UI=json.loads((ROOT/'data/interface.json').read_text())
+PUBLICATION_AUDIT=json.loads((ROOT/'data/publication-verification.json').read_text())
 BASE='https://ktzung.github.io/'
-VERSION='academic-cv-20261220'
+VERSION='academic-cv-verified-v2-20261220'
 ORCID='https://orcid.org/0009-0005-2292-1876'
 SCHOLAR='https://scholar.google.com/citations?user=Eigw3noAAAAJ&hl='
 CATEGORIES=['gv','cs','web','agent','labs']
@@ -30,6 +31,13 @@ def source_hash(value):
  return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 def load_records(group,lang):
  rows=DATA[group]
+ if group=='publications':
+  for r in rows:
+   audit=PUBLICATION_AUDIT['entries'][r['id']]
+   if audit['record_sha256']!=source_hash(r):raise ValueError(f'Review publication sources after metadata changes: {r["id"]}')
+   expected_title=r.get('english_title',r['title'])
+   if EN['publications'][r['id']]['title']!=expected_title or EN['publications'][r['id']]['venue']!=r['venue']:raise ValueError(f'Bibliographic names must match publication sources, not free translations: {r["id"]}')
+   if r.get('english_title') and (audit['title_policy']!='publisher_english_abstract' or audit.get('publisher_english_title')!=r['english_title']):raise ValueError(f'No publisher evidence for English title: {r["id"]}')
  if lang=='vi':return rows
  translations=EN[group]
  if set(translations)!={r['id'] for r in rows}:raise ValueError(f'English IDs differ: {group}')
@@ -85,14 +93,21 @@ class Site:
   return f'<div class="section-heading"><h2 id="{id}">{e(self.t(key))}</h2>'+ (f'<span class="section-en" lang="en">{e(english)}</span>' if self.lang=='vi' else '')+'</div>'
  def publication(self,p):
   authors=e(p['authors'])
-  for name in ['Tuan-Dung Kieu','Kieu Tuan Dung']:authors=authors.replace(name,f'<b>{name}</b>')
+  for name in ['Tuan-Dung Kieu','Kieu Tuan Dung','Tuan Dung Kieu','Kiều Tuấn Dũng']:authors=authors.replace(name,f'<b>{name}</b>')
   original=self.original[p['id']]
   original_html=''
   if self.lang=='en' and (p['title']!=original['title'] or p['venue']!=original['venue']):
    original_html=f'<details class="original-entry"><summary>{e(self.t("original_entry"))}</summary><div lang="vi"><p>{e(original["title"])}</p><p>{e(original["venue"])}</p></div></details>'
   translated=EN['publications'][p['id']]
   search=' '.join([original['title'],translated['title'],p['authors'],original['venue'],translated['venue']])
-  return f'<li class="publication" id="{p["id"]}" data-record-id="{p["id"]}" data-year="{p["year"]}" data-publication data-search="{e(search)}"><span class="publication-year">{p["year"]}</span><div><h3>{e(p["title"])}</h3>{f"<p class=\"pub-authors\">{authors}</p>" if authors else ""}<p class="pub-venue">{e(p["venue"])}</p>{original_html}</div></li>'
+  language='en' if self.lang=='en' and p.get('english_title') else p['language']
+  provenance=f'<span>{e(self.t("publication_language_"+p["language"]))}</span>'
+  if p.get('doi'):provenance+=f'<a href="https://doi.org/{e(p["doi"])}" target="_blank" rel="noopener">DOI: {e(p["doi"])}</a>'
+  if p.get('url'):provenance+=f'<a href="{e(p["url"])}" target="_blank" rel="noopener">{e(self.t("publication_source"))}</a>'
+  else:provenance+=f'<span>{e(self.t("publication_profile_only"))}</span>'
+  note=f'<p class="pub-source-note">{e(self.t("publication_english_abstract"))}</p>' if self.lang=='en' and p.get('english_title') else ''
+  if p.get('published_online'):note+=f'<p class="pub-source-note">{e(self.t("publication_online_date",date=p["published_online"],year=p["year"]))}</p>'
+  return f'<li class="publication" id="{p["id"]}" data-record-id="{p["id"]}" data-year="{p["year"]}" data-publication data-search="{e(search)}"><span class="publication-year">{p["year"]}</span><div><h3 lang="{language}">{e(p["title"])}</h3>{f"<p class=\"pub-authors\">{authors}</p>" if authors else ""}<p class="pub-venue">{e(p["venue"])}</p><div class="pub-provenance">{provenance}</div>{note}{original_html}</div></li>'
  def timeline(self,group):
   return '<ol class="timeline">'+''.join(f'<li data-record-id="{p["id"]}"><p class="timeline-date">{e(p["period"])}</p><div><h4>{e(p["title"])}</h4><p>{e(p["institution"])}</p></div></li>' for p in self.rows[group])+'</ol>'
  def resource_row(self,r):
@@ -112,7 +127,7 @@ class Site:
    sheets=''.join(f'''<figure data-cv-sheet><a href="{self.a(item['pdf']['path'])}#page={i}" target="_blank" rel="noopener"><img src="{self.a(page['path'])}" width="{page['width']}" height="{page['height']}" alt="{e(t('cv_image_alt',language=language,page=i,total=item['pages']))}" loading="lazy"></a><figcaption>{e(t('cv_page',page=i,total=item['pages']))}</figcaption></figure>''' for i,page in enumerate(item['previews'],1))
    options=''.join(f'<option value="{i-1}">{e(t("cv_page",page=i,total=item["pages"]))}</option>' for i in range(1,item['pages']+1))
    readers.append(f'''<details class="cv-preview" id="cv-preview-{lang}" data-cv-preview><summary>{e(t('cv_preview',language=language))} <span>PDF · {item['pages']} {'trang' if self.lang=='vi' else 'pages'}</span></summary><div class="cv-reader" data-cv-reader><div class="cv-reader-toolbar"><div class="cv-page-controls" data-cv-controls hidden><button type="button" class="button secondary" data-cv-prev>{e(t('cv_prev'))}</button><label><span class="sr-only">{e(t('cv_page_label'))}</span><select data-cv-select>{options}</select></label><button type="button" class="button secondary" data-cv-next>{e(t('cv_next'))}</button></div><a class="cv-full-pdf" href="{self.a(item['pdf']['path'])}" target="_blank" rel="noopener">{e(t('cv_open_pdf'))}<span class="sr-only"> {e(t('new_tab'))}</span></a></div><p class="sr-only" data-cv-status role="status" aria-live="polite">{e(t('cv_page',page=1,total=item['pages']))}</p><div class="cv-sheets">{sheets}</div></div></details>''')
-  return f'''<section id="cv" class="academic-section cv-section" aria-labelledby="cv-title">{self.heading('cv_title','cv-title','Academic curriculum vitae')}<p class="section-intro">{e(t('cv_intro'))}</p><p class="cv-edit-note">{e(t('cv_edit'))}</p><div class="cv-download-grid">{''.join(cards)}</div><p class="translation-note">{e(t('cv_note'))}</p><div class="cv-readers">{''.join(readers)}</div><noscript><p>{e(t('cv_fallback'))}</p></noscript></section>'''
+  return f'''<section id="cv" class="academic-section cv-section" aria-labelledby="cv-title">{self.heading('cv_title','cv-title','Academic curriculum vitae')}<p class="section-intro">{e(t('cv_intro'))}</p><p class="cv-edit-note">{e(t('cv_edit'))}</p><div class="cv-download-grid">{''.join(cards)}</div><p class="translation-note">{e(t('cv_note'))}</p><div class="cv-readers">{''.join(readers)}</div><p class="cv-previous"><a href="{self.a('archive/academic-cv-v1-2026-12-20.zip')}" download>{e(t('cv_previous'))}</a></p><noscript><p>{e(t('cv_fallback'))}</p></noscript></section>'''
  def profile(self):
   t=self.t;res='resources.html' if self.lang=='en' else 'hoc-lieu.html'
   role=DATA['role'] if self.lang=='vi' else EN['role'];affil=DATA['affiliation'] if self.lang=='vi' else EN['affiliation'];bio=DATA['biography'] if self.lang=='vi' else EN['biography']
@@ -132,6 +147,8 @@ class Site:
 <section id="hoc-lieu" class="academic-section teaching-resources" aria-labelledby="resources-title">{self.heading('open_resources','resources-title','Open educational resources')}<p>{e(t('open_resources_intro'))}</p><div class="featured-resources" aria-label="{e(t('featured_label'))}">{featured}</div><a class="button secondary" href="{res}">{e(t('all_resources',count=len(self.rows['resources'])))}</a></section>
 <section id="lien-he" class="academic-section" aria-labelledby="contact-title">{self.heading('contact','contact-title','Contact')}<p>{e(t('contact_intro'))}</p><dl class="contact-list"><div><dt>{e(t('institutional_email'))}</dt><dd><a href="mailto:dungkt@tlu.edu.vn">dungkt@tlu.edu.vn</a></dd></div><div><dt>{e(t('other_email'))}</dt><dd><a href="mailto:kieutuandung@gmail.com">kieutuandung@gmail.com</a></dd></div><div><dt>{e(t('phone'))}</dt><dd><a href="tel:0888400513">0888 400 513</a></dd></div><div><dt>{e(t('address'))}</dt><dd>{e(t('faculty'))}, {e(t('university'))}<br>{e(t('address_line'))}</dd></div></dl><div class="contact-profiles">{self.scholarly_links()}<a href="https://khcn.tlu.edu.vn" target="_blank" rel="noopener">{e(t('science_portal'))}</a></div></section></main></div>'''
   body=body.replace('<section id="lien-he"',self.cv_section()+'\n<section id="lien-he"',1)
+  marker='</div><div class="publication-controls"'
+  body=body.replace(marker,f'<a href="{self.a("assets/publication-verification.md")}" download>{e(t("publication_audit"))}</a>'+marker,1)
   body=body.replace('<div class="profile-actions">',f'<div class="profile-actions"><a class="button" href="#cv">{e(t("cv_title"))}</a>',1)
   body=body.replace('<div class="intro-links">',f'<div class="intro-links"><a href="#cv">{e(t("cv_title"))} (Word, PDF)</a>',1)
   return self.document(body)
@@ -147,6 +164,12 @@ class Site:
    text+=f'{p["year"]} · {p["title"]}\n'+(p['authors']+'\n' if p['authors'] else '')+p['venue']+'\n'
    orig=self.original[p['id']]
    if self.lang=='en' and (orig['title']!=p['title'] or orig['venue']!=p['venue']):text+=self.t('original_entry')+':\n'+orig['title']+'\n'+orig['venue']+'\n'
+   text+=self.t('publication_language_'+p['language'])+'\n'
+   if p.get('english_title') and self.lang=='en':text+=self.t('publication_english_abstract')+'\n'
+   if p.get('doi'):text+='DOI: https://doi.org/'+p['doi']+'\n'
+   if p.get('url'):text+=self.t('publication_source')+': '+p['url']+'\n'
+   else:text+=self.t('publication_profile_only')+'\n'
+   if p.get('published_online'):text+=self.t('publication_online_date',date=p['published_online'],year=p['year'])+'\n'
    text+='\n'
   return text.rstrip()+'\n'
 
@@ -158,6 +181,15 @@ def build():
   (folder/'index.html').write_text(site.profile())
   (folder/('resources.html' if lang=='en' else 'hoc-lieu.html')).write_text(site.catalogue())
   (ROOT/'assets'/('publications.en.txt' if lang=='en' else 'danh-sach-cong-bo.txt')).write_text(site.publication_text())
+ audit=['# Đối chiếu công bố / Publication verification','',PUBLICATION_AUDIT['policy'],'',f'Checked: {PUBLICATION_AUDIT["checked_date"]}','','5 original-English papers; 2 publisher English-abstract titles for Vietnamese papers; 9 titles retained in Vietnamese.','']
+ for p in DATA['publications']:
+  item=PUBLICATION_AUDIT['entries'][p['id']]
+  audit += [f'## {p["id"]}: {p["title"]}','',f'Status: {item["status"]}. Paper language: {p["language"]}.','']
+  if p.get('english_title'):audit += ['Publisher English-abstract title: '+p['english_title'],'']
+  audit += ['- '+note for note in item['notes']]
+  audit += ['- Source: '+source['url']+(' ('+source['english_title_location']+')' if source.get('english_title_location') else '') for source in item['sources']]
+  audit += ['']
+ (ROOT/'assets/publication-verification.md').write_text('\n'.join(audit).rstrip()+'\n')
  urls=['','hoc-lieu.html','en/','en/resources.html']
  sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+path+'</loc></url>' for path in urls)+'</urlset>\n'
  (ROOT/'sitemap.xml').write_text(sitemap)

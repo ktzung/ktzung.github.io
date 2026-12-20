@@ -1,0 +1,575 @@
+{
+  "checked_date": "2026-12-20",
+  "baseline_commit": "a7919e97d33c491bf837794662e4b33ff19b8cb4",
+  "scope": "Bibliographic metadata and official title identity only; no evaluation of article results.",
+  "policy": "Use original titles or English titles explicitly supplied by the publisher. Do not translate bibliography titles/venue names freely. A publisher English abstract title is not evidence that the paper language is English.",
+  "entries": {
+    "pub-01": {
+      "status": "official_record_matched",
+      "title_policy": "original_english",
+      "sources": [
+        {
+          "url": "https://fjcai.ctu.edu.vn/accepted-paper",
+          "kind": "official_conference_record",
+          "verified_fields": [
+            "title",
+            "authors"
+          ]
+        },
+        {
+          "url": "https://sachdientu.ftu.edu.vn/danh-muc/sachdientu.ftu.edu.vn/sachdientu.ftu.edu.vn/ky-yeu-hoi-thao-quoc-gia-ve-tri-tue-nhan-tao-2026-proceedings-of-the-fisu-joint-conference-on-artificial-intelligence-2026-fjcai-2026-b1881.html",
+          "kind": "university_library",
+          "verified_fields": [
+            "proceedings_title",
+            "ISBN",
+            "year"
+          ]
+        }
+      ],
+      "notes": [
+        "Official accepted-paper record confirms title and author order. FTU library confirms proceedings title and ISBN. Previously supplied page 31 and issue 1 were omitted because an individual published chapter record was not obtained."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-01",
+          "title": "FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift",
+          "authors": "Tuan-Dung Kieu, Trung-Kien Tran, Thi-Lan Le, Thanh-Hai Tran",
+          "venue": "Kỷ yếu Hội thảo Quốc gia về Trí tuệ Nhân tạo 2026 (FJCAI 2026), Số 1, tr. 31 · ISBN 978-604-45-2586-0",
+          "year": "2026"
+        },
+        "english": {
+          "title": "FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift",
+          "venue": "Proceedings of the 2026 National Workshop on Artificial Intelligence (FJCAI 2026), No. 1, p. 31 · ISBN 978-604-45-2586-0"
+        }
+      },
+      "record_sha256": "76b54f7fdaa421819cf30e804f55853e67ee2b4ea7df4b3388bc5cd71ab8c99c"
+    },
+    "pub-02": {
+      "status": "publisher_verified",
+      "title_policy": "original_english",
+      "sources": [
+        {
+          "url": "https://eudl.eu/doi/10.4108/eetinis.v12i3.8720",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://api.crossref.org/works/10.4108/eetinis.v12i3.8720",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        }
+      ],
+      "notes": [
+        "Publisher BibTeX and Crossref spell first author Tuan Dung Kieu; the PDF/DBLP may use Tuan-Dung Kieu. Publisher/Crossref author order is retained. Corrected Thi-Lan Le and Huu-Thanh Nguyen."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-02",
+          "title": "FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation",
+          "authors": "Tuan-Dung Kieu, Charles Fonbonne, Trung-Kien Tran, Thi Lan Le, Hai Vu, Huu Thanh Nguyen, Thanh-Hai Tran",
+          "venue": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218",
+          "year": "2025"
+        },
+        "english": {
+          "title": "FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation",
+          "venue": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218"
+        }
+      },
+      "record_sha256": "c91dc040d041c1d31a0ca722da0b22fe50ba0601e64dc5cfbc7619ef51cd4461"
+    },
+    "pub-03": {
+      "status": "publisher_verified",
+      "title_policy": "original_english",
+      "sources": [
+        {
+          "url": "https://jmst.mod.gov.vn/index.php/csce/article/view/1851",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://api.crossref.org/works/10.54939/1859-1043.j.mst.CSCE9.2025.101-110",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        },
+        {
+          "url": "https://en.jmst.info/index.php/csce/article/download/1851/1243/16056",
+          "kind": "publisher_PDF",
+          "verified_fields": [
+            "title",
+            "author_byline",
+            "doi",
+            "pages",
+            "year"
+          ]
+        }
+      ],
+      "notes": [
+        "Publisher PDF byline order is retained (family-name-first display). Crossref stores structured given/family names. Correct issue CSCE9 and pages 101–110."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-03",
+          "title": "BrainFL: Federated learning for brain diseases classification",
+          "authors": "Kieu Tuan Dung, Tran Ha Phuong, Tran Trung Kien, Le Thi Lan, Tran Thanh Hai",
+          "venue": "Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043",
+          "year": "2025"
+        },
+        "english": {
+          "title": "BrainFL: Federated learning for brain diseases classification",
+          "venue": "Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043"
+        }
+      },
+      "record_sha256": "fe171a96282be94ff99cbfa5b4201def8b5c7635b988178628f33a31cb5b4423"
+    },
+    "pub-04": {
+      "status": "publisher_verified",
+      "title_policy": "original_english",
+      "sources": [
+        {
+          "url": "https://ieeexplore.ieee.org/document/10772240/",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1109/JIOT.2024.3509962",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        }
+      ],
+      "notes": [
+        "Issue publication date: 2025-04-15; volume 12, issue 8, pages 10266–10277. IEEE gives first online date 2024-12-02. Canonical citation year is now issue year 2025, with online date kept separately."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-04",
+          "title": "FedDC: Label Noise Correction With Dynamic Clients for Federated Learning",
+          "authors": "Thanh-Trung Giap, Tuan-Dung Kieu, Thi-Lan Le, Thanh-Hai Tran",
+          "venue": "IEEE Internet of Things Journal · ISSN 2327-4662",
+          "year": "2024"
+        },
+        "english": {
+          "title": "FedDC: Label Noise Correction With Dynamic Clients for Federated Learning",
+          "venue": "IEEE Internet of Things Journal · ISSN 2327-4662"
+        }
+      },
+      "record_sha256": "ce8dd23421939547bda62e7639d7b40d8a437b17602bf21508b15180d03bdeff"
+    },
+    "pub-05": {
+      "status": "publisher_verified",
+      "title_policy": "original_english",
+      "sources": [
+        {
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-50818-9_32",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ]
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1007/978-3-031-50818-9_32",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        }
+      ],
+      "notes": [
+        "Springer chapter and Crossref agree on title, all nine authors, chapter DOI, pages 292–299 and year 2024. Corrected NgocTrang-Le to Ngoc-Trang Le. ICTA 2023 is conference name/year, not chapter publication year."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-05",
+          "title": "Skeleton-based student activities recognition from classroom videos",
+          "authors": "Phuong-Dung Nguyen, Xuan-Vuong Le, Viet-Duc Le, Huu-Linh Nguyen, NgocTrang-Le, Tuan-Dung Kieu, Thanh-Hai Tran, Huu-Quynh Nguyen, Thi-Lan Le",
+          "venue": "Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9",
+          "year": "2024"
+        },
+        "english": {
+          "title": "Skeleton-based student activities recognition from classroom videos",
+          "venue": "Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9"
+        }
+      },
+      "record_sha256": "fe24b5f606b5c903b1a5b8dd18677bc074eb520b0262ad6a60cb21b87c151700"
+    },
+    "pub-06": {
+      "status": "official_record_matched",
+      "title_policy": "original_vietnamese",
+      "sources": [
+        {
+          "url": "https://hoithaoquocgiacntt.ac.vn/news-2020-hoi-thao-quoc-gia-cong-nghe-thong-tin-truyen-thong-ioit-vien-cong-nghe-thong-tin-dai-hoc-ha-long.html",
+          "kind": "official_conference_record",
+          "verified_fields": [
+            "title",
+            "authors"
+          ]
+        },
+        {
+          "url": "https://hoithaoquocgiacntt.ac.vn/data/Hoithao%4023_2020_Kyyeu_Mucluc.pdf",
+          "kind": "official_proceedings_contents",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year"
+          ]
+        }
+      ],
+      "notes": [
+        "Official 2020 conference programme and contents confirm Vietnamese title and all six authors. No official English title was confirmed."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-06",
+          "title": "Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM",
+          "authors": "",
+          "venue": "Hội thảo Quốc gia lần thứ XXIII: Một số vấn đề chọn lọc của CNTT và Truyền thông (2020)",
+          "year": "2020"
+        },
+        "english": {
+          "title": "Improving Vietnamese speech recognition accuracy on DeepSpeech using the KenLM language model",
+          "venue": "23rd National Workshop on Selected Issues in Information Technology and Communications (2020)"
+        }
+      },
+      "record_sha256": "234dbf3856f00595da9f846bb656491d82a574dddfcb7d58f2c3f0decf2b48fa"
+    },
+    "pub-07": {
+      "status": "publisher_verified",
+      "title_policy": "publisher_english_abstract",
+      "sources": [
+        {
+          "url": "https://vap.ac.vn/Portals/0/TuyenTap/2020/4/18/fa7f0835392b41f4a4751e1593be09f5/43-35.pdf",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ],
+          "english_title_location": "English abstract, PDF page 7"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.15625/vap.2019.00042",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        }
+      ],
+      "notes": [
+        "The English title is printed in the publisher PDF English abstract on page 7. The paper itself is in Vietnamese. Removed the previously invented English translation.",
+        "Removed the previously supplied ISBN because it was not corroborated in the publisher/Crossref article records."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-07",
+          "title": "Nâng cao chất lượng ảnh viễn thám dựa trên phân cụm bán giám sát mờ",
+          "authors": "",
+          "venue": "Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019) · ISBN 978-604-357-201-8",
+          "year": "2019"
+        },
+        "english": {
+          "title": "Enhancing remote-sensing image quality using semi-supervised fuzzy clustering",
+          "venue": "FAIR 2019, 12th National Science and Technology Conference · ISBN 978-604-357-201-8"
+        }
+      },
+      "record_sha256": "16890815cef3b3156d26e2d5fdc88175fe49f0016f02ae2c77d7c616017588d5",
+      "publisher_english_title": "IMPROVING THE QUALITY OF MULTISPECTRAL IMAGES USING SEMI-SUPERVISED FUZZY CLUSTERING"
+    },
+    "pub-08": {
+      "status": "publisher_verified",
+      "title_policy": "publisher_english_abstract",
+      "sources": [
+        {
+          "url": "https://vap.ac.vn/Portals/0/TuyenTap/2020/4/18/fa7f0835392b41f4a4751e1593be09f5/56-36.pdf",
+          "kind": "publisher",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue"
+          ],
+          "english_title_location": "English abstract, PDF page 6"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.15625/vap.2019.00055",
+          "kind": "Crossref_metadata",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "doi"
+          ]
+        }
+      ],
+      "notes": [
+        "The English title is printed in the publisher PDF English abstract on page 6. The paper itself is in Vietnamese. Removed the previously invented English translation.",
+        "Vietnamese first-page byline and Crossref list seven authors, including Nguyễn Huy Đức. The English abstract/running head omit him; the complete first-page/Crossref byline is retained."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-08",
+          "title": "Sử dụng mô hình học máy trong hỗ trợ diễn đoán thủy lực, thủy văn trên hệ thống Bắc Hưng Hải",
+          "authors": "",
+          "venue": "Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019)",
+          "year": "2019"
+        },
+        "english": {
+          "title": "Using machine learning to support hydraulic and hydrological interpretation in the Bac Hung Hai system",
+          "venue": "FAIR 2019, 12th National Science and Technology Conference"
+        }
+      },
+      "record_sha256": "a36bb2ae4c7635db199a33b673fd5abcf4fd4b4133d94c2ba6eb54191114ceb9",
+      "publisher_english_title": "USING MACHINE LEARNING MODELS TO SUPPORT THE FORECAST OF HYDRAULIC, HYDROLOGY FORECAST ON BAC HUNG HAI"
+    },
+    "pub-09": {
+      "status": "needs_primary_source",
+      "title_policy": "original_vietnamese",
+      "sources": [],
+      "notes": [
+        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-09",
+          "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
+          "authors": "",
+          "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi",
+          "year": "2019"
+        },
+        "english": {
+          "title": "Integrating programming teaching and learning tools into Moodle",
+          "venue": "2019 Annual Scientific Conference — Thuyloi University"
+        }
+      },
+      "record_sha256": "16a088221aa44e49f6c52cf77e9e78fa7701bf0da0c55c1884add89f1321006e"
+    },
+    "pub-10": {
+      "status": "needs_primary_source",
+      "title_policy": "original_vietnamese",
+      "sources": [],
+      "notes": [
+        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-10",
+          "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
+          "authors": "",
+          "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+          "year": "2018"
+        },
+        "english": {
+          "title": "An efficient data transmission solution for IoT-based irrigation systems",
+          "venue": "2018 Annual Scientific Conference — Thuyloi University"
+        }
+      },
+      "record_sha256": "32a26cc00b79a69643ec3e46c2f83366910e227f134f184bae7228b0bc9483d8"
+    },
+    "pub-11": {
+      "status": "needs_primary_source",
+      "title_policy": "original_vietnamese",
+      "sources": [],
+      "notes": [
+        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-11",
+          "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
+          "authors": "",
+          "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+          "year": "2018"
+        },
+        "english": {
+          "title": "Building a collaborative research system through data and computing-resource sharing",
+          "venue": "2018 Annual Scientific Conference — Thuyloi University"
+        }
+      },
+      "record_sha256": "d20880bce72a472ec6f4029e407f7e9993d8da9a645c01e9c5b5d08d058d2f7c",
+      "secondary_discovery": "https://thuvienso.net/document/view/xay-dung-he-thong-hop-tac-nghien-cuu-thong-qua-viec-chia-se-du-lieu-va-tai-nguyen-tinh-toan-35420"
+    },
+    "pub-12": {
+      "status": "official_record_matched",
+      "title_policy": "original_vietnamese",
+      "sources": [
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2017/TuyenTap/000MucLuc.pdf",
+          "kind": "official_conference_record",
+          "verified_fields": [
+            "title",
+            "authors"
+          ]
+        }
+      ],
+      "notes": [
+        "Official TLU 2017 contents confirm Vietnamese title, two authors and starting page 141; no verified English title."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-12",
+          "title": "Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi",
+          "authors": "",
+          "venue": "Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi",
+          "year": "2017"
+        },
+        "english": {
+          "title": "A learning and English certification examination system at Thuyloi University",
+          "venue": "2017 Annual Scientific Conference — Thuyloi University"
+        }
+      },
+      "record_sha256": "56ed0d388a1eba3ff2ceb2fafa2f6f4a2de977f3113ad8c3249515dc5ac9cb1f"
+    },
+    "pub-13": {
+      "status": "official_record_matched",
+      "title_policy": "original_vietnamese",
+      "sources": [
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2017/TuyenTap/000MucLuc.pdf",
+          "kind": "official_conference_record",
+          "verified_fields": [
+            "title",
+            "authors"
+          ]
+        }
+      ],
+      "notes": [
+        "Official TLU 2017 contents confirm Vietnamese title, two authors and starting page 144; no verified English title."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-13",
+          "title": "Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất",
+          "authors": "",
+          "venue": "Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi",
+          "year": "2017"
+        },
+        "english": {
+          "title": "Discovering relations in biological data to reconstruct metabolic networks",
+          "venue": "2017 Annual Scientific Conference — Thuyloi University"
+        }
+      },
+      "record_sha256": "d7eeb7c4b196a1bdeee7e9760af2e1d3445bc0eac3a805f1c8859579790d9a01"
+    },
+    "pub-14": {
+      "status": "official_record_partial",
+      "title_policy": "original_vietnamese",
+      "sources": [
+        {
+          "url": "https://hoithaoquocgiacntt.ac.vn/data/Hoithao%4016_2013_Kyyeu_Mucluc.pdf",
+          "kind": "official_conference_record",
+          "verified_fields": [
+            "authors",
+            "year",
+            "starting_page"
+          ]
+        }
+      ],
+      "notes": [
+        "Official proceedings contents confirm four authors and starting page 285. Contents spell the title with “thức thi”, while the supplied profile has “thực thi”; exact article-title typography and end page remain to be checked against the full paper. The supplied Vietnamese title and page range are retained, without claiming exact-title verification or inventing an English title."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-14",
+          "title": "Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán",
+          "authors": "",
+          "venue": "Hội thảo Quốc gia lần thứ XVI: Một số vấn đề chọn lọc của CNTT và Truyền thông (2013), tr. 285–290",
+          "year": "2013"
+        },
+        "english": {
+          "title": "Scheduling workflow execution in cloud computing",
+          "venue": "16th National Workshop on Selected Issues in Information Technology and Communications (2013), pp. 285–290"
+        }
+      },
+      "record_sha256": "56f19c08aa3fb3c1685f008ad31173b84a6671c6dee56273839054e200ee8a13"
+    },
+    "pub-15": {
+      "status": "needs_primary_source",
+      "title_policy": "original_vietnamese",
+      "sources": [],
+      "notes": [
+        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-15",
+          "title": "Bài toán lập lịch Workflow trong môi trường Điện toán đám mây",
+          "authors": "",
+          "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)",
+          "year": "2013"
+        },
+        "english": {
+          "title": "The workflow scheduling problem in cloud computing",
+          "venue": "Journal of Science — Hanoi National University of Education (2013)"
+        }
+      },
+      "record_sha256": "ff756bc655fe2e5c7ae03cff0de5b3493af45a640bc06d84326a61a438ecb48c"
+    },
+    "pub-16": {
+      "status": "needs_primary_source",
+      "title_policy": "original_vietnamese",
+      "sources": [],
+      "notes": [
+        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+      ],
+      "previous": {
+        "profile": {
+          "id": "pub-16",
+          "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
+          "authors": "",
+          "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)",
+          "year": "2011"
+        },
+        "english": {
+          "title": "Black-hole attacks and countermeasures in wireless mesh networks",
+          "venue": "Journal of Science — Hanoi National University of Education (2011)"
+        }
+      },
+      "record_sha256": "94c33a34a819cc957b41ac375420226208fecd951e18447b72e44c8b6c214de4",
+      "secondary_discovery": "https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/"
+    }
+  }
+}

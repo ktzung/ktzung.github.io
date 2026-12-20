@@ -1,0 +1,373 @@
+{
+  "checked_date": "2026-12-20",
+  "description": "Bibliographic fields from actual Crossref responses; no abstracts or references are republished. Publisher PDF/official record evidence is documented separately.",
+  "records": [
+    {
+      "source_url": "https://api.crossref.org/works/10.54939/1859-1043.j.mst.csce9.2025.101-110",
+      "DOI": "10.54939/1859-1043.j.mst.csce9.2025.101-110",
+      "title": [
+        "BrainFL: Federated learning for brain diseases classification"
+      ],
+      "container-title": [
+        "Journal of Military Science and Technology"
+      ],
+      "issue": "CSCE9",
+      "page": "101-110",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            31
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.54939/1859-1043.j.mst.csce9.2025.101-110",
+      "authors": [
+        {
+          "given": "Tuan Dung",
+          "family": "Kieu"
+        },
+        {
+          "given": "Ha Phuong",
+          "family": "Tran"
+        },
+        {
+          "given": "Trung Kien",
+          "family": "Tran"
+        },
+        {
+          "given": "Thi Lan",
+          "family": "Le"
+        },
+        {
+          "given": "Thanh Hai",
+          "family": "Tran"
+        }
+      ],
+      "response_snapshot_sha256": "85601b3d401710557ed8d4ccb9b5f8ec4338c611888995b3c2609b368da5165e"
+    },
+    {
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-031-50818-9_32",
+      "DOI": "10.1007/978-3-031-50818-9_32",
+      "title": [
+        "Skeleton-Based Student Activities Recognition from Classroom Videos"
+      ],
+      "container-title": [
+        "Lecture Notes in Networks and Systems",
+        "Advances in Information and Communication Technology"
+      ],
+      "page": "292-299",
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            4
+          ]
+        ]
+      },
+      "ISBN": [
+        "9783031508172",
+        "9783031508189"
+      ],
+      "URL": "https://doi.org/10.1007/978-3-031-50818-9_32",
+      "language": "en",
+      "authors": [
+        {
+          "given": "Phuong-Dung",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Xuan-Vuong",
+          "family": "Le"
+        },
+        {
+          "given": "Viet-Duc",
+          "family": "Le"
+        },
+        {
+          "given": "Huu-Linh",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Ngoc-Trang",
+          "family": "Le"
+        },
+        {
+          "given": "Tuan-Dung",
+          "family": "Kieu"
+        },
+        {
+          "given": "Thanh-Hai",
+          "family": "Tran"
+        },
+        {
+          "given": "Huu-Quynh",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Thi-Lan",
+          "family": "Le"
+        }
+      ],
+      "response_snapshot_sha256": "d827d0aac6544a266f4fc2a121b803262a087aa0ee68a0b98a23f92cbb20d7ed"
+    },
+    {
+      "source_url": "https://api.crossref.org/works/10.1109/jiot.2024.3509962",
+      "DOI": "10.1109/jiot.2024.3509962",
+      "title": [
+        "FedDC: Label Noise Correction With Dynamic Clients for Federated Learning"
+      ],
+      "container-title": [
+        "IEEE Internet of Things Journal"
+      ],
+      "volume": "12",
+      "issue": "8",
+      "page": "10266-10277",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            15
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            15
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1109/jiot.2024.3509962",
+      "authors": [
+        {
+          "given": "Thanh-Trung",
+          "family": "Giap"
+        },
+        {
+          "given": "Tuan-Dung",
+          "family": "Kieu"
+        },
+        {
+          "given": "Thi-Lan",
+          "family": "Le"
+        },
+        {
+          "given": "Thanh-Hai",
+          "family": "Tran"
+        }
+      ],
+      "response_snapshot_sha256": "3558425fedc5e52e337870fcb9ba27a4bd718d221be89cd3c40f4e9b57f6810e"
+    },
+    {
+      "source_url": "https://api.crossref.org/works/10.4108/eetinis.v12i3.8720",
+      "DOI": "10.4108/eetinis.v12i3.8720",
+      "title": [
+        "FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation"
+      ],
+      "container-title": [
+        "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems"
+      ],
+      "volume": "12",
+      "issue": "3",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            3
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.4108/eetinis.v12i3.8720",
+      "authors": [
+        {
+          "given": "Tuan Dung",
+          "family": "Kieu"
+        },
+        {
+          "given": "Charles",
+          "family": "Fonbonne"
+        },
+        {
+          "given": "Trung-Kien",
+          "family": "Tran"
+        },
+        {
+          "given": "Thi-Lan",
+          "family": "Le"
+        },
+        {
+          "given": "Hai",
+          "family": "Vu"
+        },
+        {
+          "given": "Huu-Thanh",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Thanh-Hai",
+          "family": "Tran"
+        }
+      ],
+      "response_snapshot_sha256": "03eff53801de37662f35a589436135c8aebcfa4caeaa7e9b30ae3e8618d3d371"
+    },
+    {
+      "source_url": "https://api.crossref.org/works/10.15625/vap.2019.00042",
+      "DOI": "10.15625/vap.2019.00042",
+      "title": [
+        "NÂNG CAO CHẤT LƯỢNG ẢNH VIỄN THÁM DỰA TRÊN PHÂN CỤM BÁN GIÁM SÁT MỜ"
+      ],
+      "container-title": [
+        "KỶ YẾU HỘI NGHỊ KHOA HỌC CÔNG NGHỆ QUỐC GIA LẦN THỨ XII NGHIÊN CỨU CƠ BẢN VÀ ỨNG DỤNG CÔNG NGHỆ THÔNG TIN"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            10,
+            28
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            10,
+            28
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.15625/vap.2019.00042",
+      "authors": [
+        {
+          "given": "Nguyễn Tu",
+          "family": "Trung"
+        },
+        {
+          "given": "Trần Mạnh",
+          "family": "Tuấn"
+        },
+        {
+          "given": "Đặng Thị Thu",
+          "family": "Hiền"
+        },
+        {
+          "given": "Nguyễn Huy",
+          "family": "Đức"
+        },
+        {
+          "given": "Kiều Tuấn",
+          "family": "Dũng"
+        },
+        {
+          "given": "Nguyễn Văn",
+          "family": "Nam"
+        },
+        {
+          "given": "Đỗ Oanh",
+          "family": "Cường"
+        }
+      ],
+      "response_snapshot_sha256": "90aee8a55e2e75f1663ebce016f87d9c7cfffa9e9a027aba8c6f1cf7be3f4793"
+    },
+    {
+      "source_url": "https://api.crossref.org/works/10.15625/vap.2019.00055",
+      "DOI": "10.15625/vap.2019.00055",
+      "title": [
+        "SỬ DỤNG MÔ HÌNH HỌC MÁY TRONG HỖ TRỢ DIỄN ĐOÁN THỦY LỰC, THỦY VĂN TRÊN HỆ THỐNG BẮC HƯNG HẢI"
+      ],
+      "container-title": [
+        "KỶ YẾU HỘI NGHỊ KHOA HỌC CÔNG NGHỆ QUỐC GIA LẦN THỨ XII NGHIÊN CỨU CƠ BẢN VÀ ỨNG DỤNG CÔNG NGHỆ THÔNG TIN"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            10,
+            28
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            10,
+            28
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.15625/vap.2019.00055",
+      "authors": [
+        {
+          "given": "Nguyễn Văn",
+          "family": "Nam"
+        },
+        {
+          "given": "Trần Mạnh",
+          "family": "Tuấn"
+        },
+        {
+          "given": "Đặng Thị Thu",
+          "family": "Hiền"
+        },
+        {
+          "given": "Nguyễn Huy",
+          "family": "Đức"
+        },
+        {
+          "given": "Kiều Tuấn",
+          "family": "Dũng"
+        },
+        {
+          "given": "Đỗ Oanh",
+          "family": "Cường"
+        },
+        {
+          "given": "Nguyễn Tu",
+          "family": "Trung"
+        }
+      ],
+      "response_snapshot_sha256": "5a1a12804dfb0f2a38c6cb86130d9baccd64417d0823ca61dfecd99886684624"
+    }
+  ]
+}
