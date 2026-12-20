@@ -9,6 +9,7 @@ Website cá nhân tại https://ktzung.github.io/, xuất bản bằng GitHub Pa
 | Hồ sơ, nghiên cứu, công bố, đề tài, đào tạo, giảng dạy, liên hệ | `/` | `/en/` |
 | Danh mục 47 học liệu | `/hoc-lieu.html` | `/en/resources.html` |
 | Danh mục công bố tải về | `/assets/danh-sach-cong-bo.txt` | `/assets/publications.en.txt` |
+| CV khoa học, xem từng trang và tải Word/PDF | `/#cv` | `/en/#cv` |
 
 Nút VI/EN hiện trên cả bốn trang. Chuyển ngôn ngữ giữ loại trang, mục đang xem, từ khoá tìm kiếm, năm công bố và nhóm học liệu. Tìm kiếm dùng cùng chỉ mục Việt/Anh nên giữ được kết quả khi đổi ngôn ngữ. Khi tắt JavaScript, các liên kết ngôn ngữ vẫn hoạt động và nội dung vẫn có đầy đủ; phần lưu ngữ cảnh/bộ lọc cần JavaScript.
 
@@ -40,9 +41,13 @@ node --check site.js
 python3 -m http.server 8794 --bind 127.0.0.1
 ```
 
-Mở http://127.0.0.1:8794/. Kiểm tra cả hai trang của mỗi ngôn ngữ, nút VI/EN ở màn hình nhỏ, bàn phím, tìm kiếm, bộ lọc, trạng thái rỗng và chuyển ngôn ngữ trong lúc đang lọc. Bằng chứng chạy thử nằm trong `.build/` (không xuất bản). Lượt kiểm tra địa phương có 252 kiểm tra nội dung cũ và 495 kiểm tra song ngữ/tài nguyên; kiểm tra trình duyệt bao phủ bốn trang ở sáu kích thước, gồm điện thoại nhỏ và nằm ngang. Những kiểm tra này không chứng nhận toàn bộ nội dung học thuật hoặc tình trạng hoạt động của các website đích.
+Mở http://127.0.0.1:8794/. Kiểm tra cả hai trang của mỗi ngôn ngữ, nút VI/EN ở màn hình nhỏ, bàn phím, tìm kiếm, bộ lọc, trạng thái rỗng và chuyển ngôn ngữ trong lúc đang lọc. Bằng chứng chạy thử nằm trong `.build/` (không xuất bản). Bản có CV đạt 312 kiểm tra nội dung/liên kết/bản lưu, 664 kiểm tra song ngữ/tài nguyên và 604 kiểm tra CV. Lượt kiểm tra giao diện song ngữ trước đó bao phủ bốn trang ở sáu kích thước, gồm điện thoại nhỏ và nằm ngang; phần CV được kiểm tra thêm 23 thao tác và tám cấu hình màn hình, ghi ở `docs/academic-cv.md`. Những kiểm tra này không chứng nhận toàn bộ nội dung học thuật hoặc tình trạng hoạt động của các website đích.
 
-Nút in hồ sơ dùng hộp thoại in/lưu PDF của trình duyệt; không phải CV PDF được biên soạn riêng. `beforeprint` mở toàn bộ công trình và thông tin gốc, kể cả khi đang lọc; sau in khôi phục trạng thái.
+CV khoa học có hai bản Việt/Anh, mỗi bản 6 trang A4, với Word có thể chỉnh sửa và PDF xuất từ chính bản Word. Mục `#cv` có bốn liên kết tải trực tiếp, ảnh trang đầu và khung xem trước chuyển từng trang; không phụ thuộc trình đọc PDF nhúng hoặc dịch vụ bên ngoài. Xem trước thu gọn khi vào hồ sơ, mở qua liên kết trên từng thẻ; liên kết sâu `#cv-preview-vi` và `#cv-preview-en` mở đúng bản. Nút VI/EN giữ mục CV đang xem. Khi tắt JavaScript, các nút tải, liên kết PDF và toàn bộ ảnh trang trong mục mở rộng vẫn sử dụng được.
+
+CV kế thừa dữ liệu đã kiểm tra của website: đủ 16 công trình, 5 đề tài, 4 mục đào tạo, 2 mục công tác, 3 hướng nghiên cứu, 5 chủ đề giảng dạy và 19 học liệu tiêu biểu; dẫn tới danh mục đầy đủ 47 học liệu. Thông tin thư mục gốc được giữ trong cả hai CV; bản tiếng Anh thêm bản dịch tên công trình tiếng Việt. Không tự điền danh sách tác giả còn thiếu, bằng cấp hoặc chỉ số trích dẫn. Quy trình tái tạo và kiểm tra ở `docs/academic-cv.md`.
+
+Nút in hồ sơ cũ vẫn dùng hộp thoại in của trình duyệt. `beforeprint` mở toàn bộ công trình và thông tin gốc, kể cả khi đang lọc; sau in khôi phục trạng thái. Phần CV tải về được loại khỏi bản in trang web để tránh lặp các trang xem trước.
 
 ## Lưu trữ và triển khai
 
