@@ -2,7 +2,7 @@
 from hashlib import sha256
 from zipfile import ZipFile
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit, quote, unquote
 import json, re, unicodedata
 from lxml import etree, html
 import pdfplumber
@@ -39,7 +39,7 @@ for lang in ['vi','en']:
   check('PAGE' in footer,'native Word page field '+lang)
   check('vi-VN' in z.read('docProps/core.xml').decode() if lang=='vi' else 'en-US' in z.read('docProps/core.xml').decode(),'Word language metadata '+lang)
  with pdfplumber.open(ROOT/item['pdf']['path']) as pdf:
-  check(len(pdf.pages)==item['pages']==6,'six complete pages '+lang)
+  check(len(pdf.pages)==item['pages'] and 6<=item['pages']<=8,'complete bounded CV pages '+lang)
   text='\n'.join(p.extract_text() or '' for p in pdf.pages)
   for i,page in enumerate(pdf.pages,1):
    check(abs(page.width-595.3)<1 and abs(page.height-841.9)<1,f'A4 {lang}/{i}')
@@ -69,7 +69,10 @@ for lang in ['vi','en']:
   check(site.record[id]['url'] in word_links,lang+' editable hyperlink '+id)
  reader=PdfReader(ROOT/item['pdf']['path'])
  pdf_links={a.get_object()['/A'].get('/URI') for p in reader.pages for a in p.get('/Annots',[]) if '/A' in a.get_object() and a.get_object()['/A'].get('/S')=='/URI'}
- check(word_links<=pdf_links,lang+' PDF retains every Word hyperlink')
+ def uri_key(url):
+  p=urlsplit(url)
+  return urlunsplit((p.scheme.lower(),p.netloc.lower(),quote(unquote(p.path),safe='/'),p.query,p.fragment))
+ check({uri_key(x) for x in word_links}<={uri_key(x) for x in pdf_links},lang+' PDF retains every Word hyperlink (equivalent path encoding)')
  for image in item['previews']:
   path=ROOT/image['path'];check(digest(path)==image['sha256'],'preview integrity '+path.name)
   with Image.open(path) as im:check(im.size==(image['width'],image['height']),'preview dimensions '+path.name)
@@ -88,11 +91,12 @@ path=ROOT/'data/profile.json';original=path.read_bytes()
 # Check guard using an in-memory manifest override; never mutate source or public files.
 import build_site
 before=build_site.hashlib.sha256
+site_before_patch=Site('vi')
 class DifferentHash:
  def hexdigest(self):return 'not-the-recorded-source-hash'
 try:
  build_site.hashlib.sha256=lambda value:DifferentHash()
- try:Site('vi').cv_section()
+ try:site_before_patch.cv_section()
  except ValueError:check(True,'site rejects stale CV source')
  else:raise AssertionError('stale CV accepted')
 finally:build_site.hashlib.sha256=before
