@@ -1,0 +1,95 @@
+PUBLICATION LIST · TUAN-DUNG KIEU
+
+Profile source: https://ktzung.github.io/en/
+Google Scholar: https://scholar.google.com/citations?user=Eigw3noAAAAJ&hl=en
+
+English translations of Vietnamese titles and venues are provided for reference. Original bibliographic entries are retained for citation.
+
+2026 · FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift
+Tuan-Dung Kieu, Trung-Kien Tran, Thi-Lan Le, Thanh-Hai Tran
+Proceedings of the 2026 National Workshop on Artificial Intelligence (FJCAI 2026), No. 1, p. 31 · ISBN 978-604-45-2586-0
+Original bibliographic entry:
+FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift
+Kỷ yếu Hội thảo Quốc gia về Trí tuệ Nhân tạo 2026 (FJCAI 2026), Số 1, tr. 31 · ISBN 978-604-45-2586-0
+
+2025 · FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation
+Tuan-Dung Kieu, Charles Fonbonne, Trung-Kien Tran, Thi Lan Le, Hai Vu, Huu Thanh Nguyen, Thanh-Hai Tran
+EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218
+
+2025 · BrainFL: Federated learning for brain diseases classification
+Kieu Tuan Dung, Tran Ha Phuong, Tran Trung Kien, Le Thi Lan, Tran Thanh Hai
+Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043
+
+2024 · FedDC: Label Noise Correction With Dynamic Clients for Federated Learning
+Thanh-Trung Giap, Tuan-Dung Kieu, Thi-Lan Le, Thanh-Hai Tran
+IEEE Internet of Things Journal · ISSN 2327-4662
+
+2024 · Skeleton-based student activities recognition from classroom videos
+Phuong-Dung Nguyen, Xuan-Vuong Le, Viet-Duc Le, Huu-Linh Nguyen, NgocTrang-Le, Tuan-Dung Kieu, Thanh-Hai Tran, Huu-Quynh Nguyen, Thi-Lan Le
+Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9
+
+2020 · Improving Vietnamese speech recognition accuracy on DeepSpeech using the KenLM language model
+23rd National Workshop on Selected Issues in Information Technology and Communications (2020)
+Original bibliographic entry:
+Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM
+Hội thảo Quốc gia lần thứ XXIII: Một số vấn đề chọn lọc của CNTT và Truyền thông (2020)
+
+2019 · Enhancing remote-sensing image quality using semi-supervised fuzzy clustering
+FAIR 2019, 12th National Science and Technology Conference · ISBN 978-604-357-201-8
+Original bibliographic entry:
+Nâng cao chất lượng ảnh viễn thám dựa trên phân cụm bán giám sát mờ
+Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019) · ISBN 978-604-357-201-8
+
+2019 · Using machine learning to support hydraulic and hydrological interpretation in the Bac Hung Hai system
+FAIR 2019, 12th National Science and Technology Conference
+Original bibliographic entry:
+Sử dụng mô hình học máy trong hỗ trợ diễn đoán thủy lực, thủy văn trên hệ thống Bắc Hưng Hải
+Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019)
+
+2019 · Integrating programming teaching and learning tools into Moodle
+2019 Annual Scientific Conference — Thuyloi University
+Original bibliographic entry:
+Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle
+Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi
+
+2018 · An efficient data transmission solution for IoT-based irrigation systems
+2018 Annual Scientific Conference — Thuyloi University
+Original bibliographic entry:
+Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới
+Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+
+2018 · Building a collaborative research system through data and computing-resource sharing
+2018 Annual Scientific Conference — Thuyloi University
+Original bibliographic entry:
+Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán
+Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+
+2017 · A learning and English certification examination system at Thuyloi University
+2017 Annual Scientific Conference — Thuyloi University
+Original bibliographic entry:
+Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi
+Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi
+
+2017 · Discovering relations in biological data to reconstruct metabolic networks
+2017 Annual Scientific Conference — Thuyloi University
+Original bibliographic entry:
+Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất
+Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi
+
+2013 · Scheduling workflow execution in cloud computing
+16th National Workshop on Selected Issues in Information Technology and Communications (2013), pp. 285–290
+Original bibliographic entry:
+Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán
+Hội thảo Quốc gia lần thứ XVI: Một số vấn đề chọn lọc của CNTT và Truyền thông (2013), tr. 285–290
+
+2013 · The workflow scheduling problem in cloud computing
+Journal of Science — Hanoi National University of Education (2013)
+Original bibliographic entry:
+Bài toán lập lịch Workflow trong môi trường Điện toán đám mây
+Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)
+
+2011 · Black-hole attacks and countermeasures in wireless mesh networks
+Journal of Science — Hanoi National University of Education (2011)
+Original bibliographic entry:
+Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh
+Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)

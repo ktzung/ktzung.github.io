@@ -1,6 +1,6 @@
-# DANH MỤC CÔNG BỐ · KIỀU TUẤN DŨNG
+DANH MỤC CÔNG BỐ · KIỀU TUẤN DŨNG
 
-Nguồn: thông tin hồ sơ hiện có tại https://ktzung.github.io/
+Nguồn hồ sơ: https://ktzung.github.io/
 Google Scholar: https://scholar.google.com/citations?user=Eigw3noAAAAJ&hl=vi
 
 2026 · FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift

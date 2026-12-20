@@ -1,0 +1,402 @@
+{
+  "site_tagline": {
+    "vi": "Nghiên cứu & giảng dạy",
+    "en": "Research & teaching"
+  },
+  "skip": {
+    "vi": "Đến nội dung chính",
+    "en": "Skip to main content"
+  },
+  "home_label": {
+    "vi": "Kiều Tuấn Dũng, trang chủ",
+    "en": "Kieu Tuan Dung, home"
+  },
+  "main_nav": {
+    "vi": "Điều hướng chính",
+    "en": "Main navigation"
+  },
+  "language_nav": {
+    "vi": "Ngôn ngữ / Language",
+    "en": "Language / Ngôn ngữ"
+  },
+  "menu": {
+    "vi": "Menu",
+    "en": "Menu"
+  },
+  "about": {
+    "vi": "Giới thiệu",
+    "en": "About"
+  },
+  "research": {
+    "vi": "Nghiên cứu",
+    "en": "Research"
+  },
+  "publications": {
+    "vi": "Công bố khoa học",
+    "en": "Publications"
+  },
+  "nav_publications": {
+    "vi": "Công bố",
+    "en": "Publications"
+  },
+  "teaching": {
+    "vi": "Giảng dạy & bồi dưỡng",
+    "en": "Teaching & professional development"
+  },
+  "nav_teaching": {
+    "vi": "Giảng dạy",
+    "en": "Teaching"
+  },
+  "contact": {
+    "vi": "Liên hệ",
+    "en": "Contact"
+  },
+  "resources": {
+    "vi": "Học liệu",
+    "en": "Resources"
+  },
+  "academic_profile": {
+    "vi": "Hồ sơ học thuật",
+    "en": "Academic profile"
+  },
+  "profile_summary": {
+    "vi": "Thông tin học thuật tóm tắt",
+    "en": "Academic profile summary"
+  },
+  "side_role": {
+    "vi": "Giảng viên chính",
+    "en": "Senior Lecturer"
+  },
+  "side_study": {
+    "vi": "Nghiên cứu sinh Khoa học máy tính",
+    "en": "PhD student in Computer Science"
+  },
+  "faculty": {
+    "vi": "Khoa Công nghệ thông tin",
+    "en": "Faculty of Information Technology"
+  },
+  "university": {
+    "vi": "Trường Đại học Thủy lợi",
+    "en": "Thuyloi University"
+  },
+  "print": {
+    "vi": "In hồ sơ / lưu PDF",
+    "en": "Print profile / save PDF"
+  },
+  "background": {
+    "vi": "Đào tạo & công tác",
+    "en": "Education & appointments"
+  },
+  "browse_resources": {
+    "vi": "Tra cứu học liệu",
+    "en": "Browse learning resources"
+  },
+  "educational_software": {
+    "vi": "Học liệu & phần mềm giáo dục",
+    "en": "Learning resources & educational software"
+  },
+  "academic_contact": {
+    "vi": "Liên hệ học thuật",
+    "en": "Academic contact"
+  },
+  "research_interests": {
+    "vi": "Hướng nghiên cứu",
+    "en": "Research interests"
+  },
+  "research_figure": {
+    "vi": "Minh hoạ các chủ đề nghiên cứu và sự kết nối giữa chúng",
+    "en": "Illustration of the research topics and their connections"
+  },
+  "research_caption": {
+    "vi": "Các hướng nghiên cứu · Minh hoạ khái niệm",
+    "en": "Research themes · Conceptual illustration"
+  },
+  "research_card_alt": {
+    "vi": "Minh hoạ khái niệm: {title}",
+    "en": "Conceptual illustration: {title}"
+  },
+  "projects": {
+    "vi": "Đề tài & nhiệm vụ nghiên cứu",
+    "en": "Research projects"
+  },
+  "appointments": {
+    "vi": "Công tác",
+    "en": "Academic appointments"
+  },
+  "education": {
+    "vi": "Đào tạo",
+    "en": "Education"
+  },
+  "publications_intro": {
+    "vi": "Danh mục công trình theo năm. Hồ sơ Google Scholar cung cấp thêm thông tin trích dẫn và liên kết đến các công trình.",
+    "en": "Publications listed by year. The Google Scholar profile provides citation information and links to the papers."
+  },
+  "publication_translation_note": {
+    "vi": "",
+    "en": "English translations of Vietnamese titles and venues are provided for reference. Original bibliographic entries are retained for citation."
+  },
+  "scholar_profile": {
+    "vi": "Hồ sơ Google Scholar",
+    "en": "Google Scholar profile"
+  },
+  "download_publications": {
+    "vi": "Tải danh mục TXT",
+    "en": "Download publication list"
+  },
+  "find_publication": {
+    "vi": "Tìm công trình",
+    "en": "Find a publication"
+  },
+  "publication_placeholder": {
+    "vi": "Tên bài, tác giả hoặc nơi công bố",
+    "en": "Title, author or publication venue"
+  },
+  "year": {
+    "vi": "Năm",
+    "en": "Year"
+  },
+  "all_years": {
+    "vi": "Tất cả các năm",
+    "en": "All years"
+  },
+  "publication_count": {
+    "vi": "{total} công trình trong danh mục · {recent} công trình gần đây, {older} công trình trong danh mục mở rộng.",
+    "en": "{total} publications · {recent} recent entries and {older} in the earlier-publications section."
+  },
+  "publication_matches": {
+    "vi": "{count}/{total} công trình phù hợp",
+    "en": "{count}/{total} matching publications"
+  },
+  "earlier_publications": {
+    "vi": "Công trình trước năm 2024",
+    "en": "Publications before 2024"
+  },
+  "paper_count": {
+    "vi": "{count} công trình",
+    "en": "{count} publications"
+  },
+  "pub_empty": {
+    "vi": "Chưa có công trình phù hợp với từ khoá và năm đã chọn.",
+    "en": "No publications match the selected keywords and year."
+  },
+  "pub_reset": {
+    "vi": "Xem lại toàn bộ danh mục",
+    "en": "Show all publications"
+  },
+  "original_entry": {
+    "vi": "Thông tin thư mục gốc",
+    "en": "Original bibliographic entry"
+  },
+  "original_title": {
+    "vi": "Tên bài gốc",
+    "en": "Original title"
+  },
+  "original_venue": {
+    "vi": "Nơi công bố gốc",
+    "en": "Original venue"
+  },
+  "open_resources": {
+    "vi": "Học liệu mở & phòng thực hành",
+    "en": "Open educational resources & laboratories"
+  },
+  "open_resources_intro": {
+    "vi": "Học liệu tương tác, sổ tay số và phòng thực hành dùng trong các học phần Công nghệ thông tin và chương trình bồi dưỡng giáo viên.",
+    "en": "Interactive resources, digital handbooks and laboratories used in Information Technology courses and teacher development programmes."
+  },
+  "all_resources": {
+    "vi": "Tra cứu toàn bộ {count} học liệu",
+    "en": "Browse all {count} learning resources"
+  },
+  "contact_intro": {
+    "vi": "Trao đổi về nghiên cứu, giảng dạy và hợp tác phát triển học liệu số.",
+    "en": "For discussions about research, teaching and collaborative development of digital learning resources."
+  },
+  "institutional_email": {
+    "vi": "Email cơ quan",
+    "en": "Institutional email"
+  },
+  "other_email": {
+    "vi": "Email khác",
+    "en": "Other email"
+  },
+  "phone": {
+    "vi": "Điện thoại",
+    "en": "Phone"
+  },
+  "address": {
+    "vi": "Địa chỉ",
+    "en": "Address"
+  },
+  "address_line": {
+    "vi": "175 Tây Sơn, Kim Liên, Hà Nội",
+    "en": "175 Tay Son, Kim Lien, Hanoi, Viet Nam"
+  },
+  "science_portal": {
+    "vi": "Cổng khoa học & công nghệ TLU",
+    "en": "TLU science & technology portal"
+  },
+  "catalogue": {
+    "vi": "Danh mục học liệu",
+    "en": "Learning resource catalogue"
+  },
+  "previous_design": {
+    "vi": "Giao diện trước",
+    "en": "Previous design"
+  },
+  "previous_download": {
+    "vi": "Tải bản giao diện học thuật trước",
+    "en": "Download the previous academic version"
+  },
+  "back_top": {
+    "vi": "Đầu trang",
+    "en": "Back to top"
+  },
+  "footer_note": {
+    "vi": "© 2026 · Website cá nhân · Tiếng Việt / English",
+    "en": "© 2026 · Personal academic website · Tiếng Việt / English"
+  },
+  "breadcrumb": {
+    "vi": "Vị trí trang",
+    "en": "Breadcrumb"
+  },
+  "resource_kicker": {
+    "vi": "Giảng dạy & chia sẻ học thuật",
+    "en": "Teaching & open knowledge"
+  },
+  "resource_title": {
+    "vi": "Học liệu mở & phòng thực hành",
+    "en": "Open learning resources & laboratories"
+  },
+  "resource_intro": {
+    "vi": "Các tài nguyên công khai phục vụ giảng dạy Công nghệ thông tin, học tập qua thực hành và bồi dưỡng nhà giáo.",
+    "en": "Public resources for Information Technology teaching, hands-on learning and educator development."
+  },
+  "resource_language_note": {
+    "vi": "Danh mục có hai ngôn ngữ; học liệu liên kết giữ ngôn ngữ gốc của từng website.",
+    "en": "The catalogue is bilingual; linked learning sites retain their original languages."
+  },
+  "resource_help_title": {
+    "vi": "Tìm tài nguyên phù hợp",
+    "en": "Find the right resource"
+  },
+  "resource_help": {
+    "vi": "Chọn nhóm chuyên môn hoặc tìm theo tên nền tảng. Mỗi tài nguyên mở ở tab riêng.",
+    "en": "Choose a subject group or search by platform name. Each resource opens in a new tab."
+  },
+  "see_teaching": {
+    "vi": "Xem chủ đề giảng dạy",
+    "en": "Explore teaching topics"
+  },
+  "resource_catalogue_label": {
+    "vi": "Danh mục học liệu",
+    "en": "Resource catalogue"
+  },
+  "resource_find": {
+    "vi": "Tìm học liệu",
+    "en": "Find a resource"
+  },
+  "resource_placeholder": {
+    "vi": "Ví dụ: học máy, Qoder, Linux…",
+    "en": "For example: machine learning, Qoder, Linux…"
+  },
+  "resource_groups": {
+    "vi": "Nhóm học liệu",
+    "en": "Resource groups"
+  },
+  "all": {
+    "vi": "Tất cả",
+    "en": "All"
+  },
+  "resource_count": {
+    "vi": "{count}/{total} tài nguyên",
+    "en": "{count}/{total} resources"
+  },
+  "resource_total": {
+    "vi": "{count} tài nguyên trong danh mục",
+    "en": "{count} resources in the catalogue"
+  },
+  "resource_empty": {
+    "vi": "Chưa tìm thấy tài nguyên phù hợp",
+    "en": "No matching resources"
+  },
+  "resource_empty_help": {
+    "vi": "Thử từ khoá ngắn hơn hoặc chọn nhóm khác.",
+    "en": "Try a shorter keyword or choose another group."
+  },
+  "resource_reset": {
+    "vi": "Xoá tìm kiếm và bộ lọc",
+    "en": "Clear search and filters"
+  },
+  "open_resource": {
+    "vi": "Mở học liệu",
+    "en": "Open resource"
+  },
+  "open_resource_named": {
+    "vi": "Mở {title}",
+    "en": "Open {title}"
+  },
+  "new_tab": {
+    "vi": "(tab mới)",
+    "en": "(new tab)"
+  },
+  "no_js": {
+    "vi": "Danh mục đầy đủ được hiển thị bên dưới. Bật JavaScript để tìm kiếm và lọc tài nguyên.",
+    "en": "The complete catalogue is shown below. Enable JavaScript to search and filter resources."
+  },
+  "profile_meta_title": {
+    "vi": "Kiều Tuấn Dũng · Nghiên cứu & giảng dạy",
+    "en": "Tuan-Dung Kieu · Research & Teaching"
+  },
+  "profile_description": {
+    "vi": "Hồ sơ học thuật của Kiều Tuấn Dũng, Khoa Công nghệ thông tin, Trường Đại học Thủy lợi: hướng nghiên cứu, công bố khoa học, giảng dạy và học liệu mở.",
+    "en": "Academic profile of Tuan-Dung Kieu at Thuyloi University: research interests, publications, projects, teaching and open educational resources."
+  },
+  "resource_meta_title": {
+    "vi": "Học liệu mở & phòng thực hành · Kiều Tuấn Dũng",
+    "en": "Open Resources & Laboratories · Tuan-Dung Kieu"
+  },
+  "resource_description": {
+    "vi": "Tra cứu tài nguyên giảng dạy, phòng thực hành Công nghệ thông tin, sổ tay AI và học liệu bồi dưỡng giáo viên của Kiều Tuấn Dũng.",
+    "en": "Browse Tuan-Dung Kieu’s teaching resources, interactive IT laboratories, AI handbooks and educator development materials."
+  },
+  "publication_txt_title": {
+    "vi": "DANH MỤC CÔNG BỐ · KIỀU TUẤN DŨNG",
+    "en": "PUBLICATION LIST · TUAN-DUNG KIEU"
+  },
+  "source_label": {
+    "vi": "Nguồn hồ sơ",
+    "en": "Profile source"
+  },
+  "group_gv": {
+    "vi": "Bồi dưỡng giáo viên & AI",
+    "en": "Teacher development & AI"
+  },
+  "group_cs": {
+    "vi": "Khoa học máy tính & AI",
+    "en": "Computer science & AI"
+  },
+  "group_web": {
+    "vi": "Web, di động & Git",
+    "en": "Web, mobile & Git"
+  },
+  "group_agent": {
+    "vi": "Sổ tay tác tử AI",
+    "en": "AI agent handbooks"
+  },
+  "group_labs": {
+    "vi": "Phòng thực hành chuyên ngành",
+    "en": "Specialist laboratories"
+  },
+  "category_count": {
+    "vi": "{count} tài nguyên",
+    "en": "{count} resources"
+  },
+  "visual_caption": {
+    "vi": "Minh hoạ theo chủ đề",
+    "en": "Topic illustration"
+  },
+  "featured_label": {
+    "vi": "Một số học liệu tiêu biểu",
+    "en": "Featured learning resources"
+  }
+}
