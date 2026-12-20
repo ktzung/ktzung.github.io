@@ -1,0 +1,185 @@
+{
+  "release": "2026-12-20",
+  "sources": {
+    "data/profile.json": "6803a282adce36347ae59e38a24a7fdc1ed22fd0b6964e306f0bfe62c67fdfbc",
+    "data/profile.en.json": "ac43953245339008ab36f8fc37357722f0205d8cf1a2a10378ab53215afc8b84",
+    "data/cv.json": "06fe5845d46dcb59a85ec9c5cdf73292c655bbf39f590ed7e26df0d660bd7af8",
+    "scripts/build_cv.py": "caa260183d10b0740befd99a473799189510664ac944a10e735814321015eeaa"
+  },
+  "record_ids": {
+    "research": [
+      "research-federated",
+      "research-vision",
+      "research-distributed"
+    ],
+    "publications": [
+      "pub-01",
+      "pub-02",
+      "pub-03",
+      "pub-04",
+      "pub-05",
+      "pub-06",
+      "pub-07",
+      "pub-08",
+      "pub-09",
+      "pub-10",
+      "pub-11",
+      "pub-12",
+      "pub-13",
+      "pub-14",
+      "pub-15",
+      "pub-16"
+    ],
+    "projects": [
+      "project-01",
+      "project-02",
+      "project-03",
+      "project-04",
+      "project-05"
+    ],
+    "education": [
+      "education-01",
+      "education-02",
+      "education-03",
+      "education-04"
+    ],
+    "career": [
+      "career-01",
+      "career-02"
+    ],
+    "teaching": [
+      "teaching-01",
+      "teaching-02",
+      "teaching-03",
+      "teaching-04",
+      "teaching-05"
+    ]
+  },
+  "selected_resources": [
+    "resource-01",
+    "resource-02",
+    "resource-03",
+    "resource-04",
+    "resource-05",
+    "resource-06",
+    "resource-07",
+    "resource-08",
+    "resource-09",
+    "resource-10",
+    "resource-11",
+    "resource-12",
+    "resource-13",
+    "resource-14",
+    "resource-15",
+    "resource-16",
+    "resource-17",
+    "resource-18",
+    "resource-19"
+  ],
+  "documents": {
+    "vi": {
+      "pages": 6,
+      "cover": "assets/cv/2026-12-20/vi-cover.webp",
+      "previews": [
+        {
+          "path": "assets/cv/2026-12-20/vi-page-01.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "b1865f54f3f9a9b215c056ac004d30b96ece43e0a529f4055b363241c611d481"
+        },
+        {
+          "path": "assets/cv/2026-12-20/vi-page-02.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "26dfa79e0c4fa75dc43616dd4c4215485ca95cbb3a126ac842f9164bdcf57b80"
+        },
+        {
+          "path": "assets/cv/2026-12-20/vi-page-03.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "0b848f3962e430d28047deecf11e5c8ade1c67794660127607adb098e19465e5"
+        },
+        {
+          "path": "assets/cv/2026-12-20/vi-page-04.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "5caf03178fe5086fc12ba352543c74474b8164eeddb1688314affee22933ec51"
+        },
+        {
+          "path": "assets/cv/2026-12-20/vi-page-05.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "94378cc350244f3541533a3ebb84fe19b73ce01c0761b9e3bad6b097a0dafba0"
+        },
+        {
+          "path": "assets/cv/2026-12-20/vi-page-06.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "77246130183c86c4c8446c0dc347f5fd2c220f4a7dd43f665172a4a5c07dade8"
+        }
+      ],
+      "docx": {
+        "path": "assets/cv/2026-12-20/kieu-tuan-dung-academic-cv-vi.docx",
+        "bytes": 43499,
+        "sha256": "5fc3c5d65eb183989bb0f37ab9010084a8751531403eb9b0c01e03c02fc6a565"
+      },
+      "pdf": {
+        "path": "assets/cv/2026-12-20/kieu-tuan-dung-academic-cv-vi.pdf",
+        "bytes": 228171,
+        "sha256": "4bf98fc9462a71a315697d66e52d11b0b03f462b71a57edc9ad15f61b831d5eb"
+      }
+    },
+    "en": {
+      "pages": 6,
+      "cover": "assets/cv/2026-12-20/en-cover.webp",
+      "previews": [
+        {
+          "path": "assets/cv/2026-12-20/en-page-01.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "bd01b7612c36b9cf5f53a2b24e238f35c12141237c8999c76cd3e80331203d13"
+        },
+        {
+          "path": "assets/cv/2026-12-20/en-page-02.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "b45db539b885a41f81a07f23389c1c31357d5b76e4ea9ae00a5d2d9c7dcfe8e9"
+        },
+        {
+          "path": "assets/cv/2026-12-20/en-page-03.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "1d3403a97e9d7b251f292a953c86475d8bdc67c6fc11dca0a33b2c64fad12a54"
+        },
+        {
+          "path": "assets/cv/2026-12-20/en-page-04.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "8508415452a059c8f12d2fe8e772906ef0484ad45dd35c2337f7c8d550cdadde"
+        },
+        {
+          "path": "assets/cv/2026-12-20/en-page-05.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "24c028d33937abae8993020aedcecc8654170f72b78c580f5d80d4c50d657f56"
+        },
+        {
+          "path": "assets/cv/2026-12-20/en-page-06.webp",
+          "width": 1120,
+          "height": 1584,
+          "sha256": "0340dd5b8e1b62dc557862fdfbeaae2515f4b6005c934b7ebe1f3675c1082425"
+        }
+      ],
+      "docx": {
+        "path": "assets/cv/2026-12-20/kieu-tuan-dung-academic-cv-en.docx",
+        "bytes": 43879,
+        "sha256": "493b66105052fdcc8ed6377b242b43a800a05ffb7847157648e7af4ae1e3a58b"
+      },
+      "pdf": {
+        "path": "assets/cv/2026-12-20/kieu-tuan-dung-academic-cv-en.pdf",
+        "bytes": 215679,
+        "sha256": "d81bd207113c80933b494552ee47acc388ee7edbde2957fce8bac6477eb0577a"
+      }
+    }
+  }
+}

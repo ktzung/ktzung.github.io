@@ -398,5 +398,89 @@
   "featured_label": {
     "vi": "Một số học liệu tiêu biểu",
     "en": "Featured learning resources"
+  },
+  "cv_title": {
+    "vi": "CV khoa học",
+    "en": "Academic CV"
+  },
+  "cv_intro": {
+    "vi": "Hai phiên bản Việt–Anh được biên soạn từ cùng dữ liệu hồ sơ, gồm nghiên cứu, toàn bộ công bố, đề tài, đào tạo, công tác, giảng dạy và học liệu tiêu biểu.",
+    "en": "The Vietnamese and English editions share the same profile records, covering research, all publications, projects, education, appointments, teaching and selected educational resources."
+  },
+  "cv_vi": {
+    "vi": "Bản tiếng Việt",
+    "en": "Vietnamese edition"
+  },
+  "cv_en": {
+    "vi": "Bản tiếng Anh",
+    "en": "English edition"
+  },
+  "cv_pdf": {
+    "vi": "Tải PDF",
+    "en": "Download PDF"
+  },
+  "cv_word": {
+    "vi": "Tải Word",
+    "en": "Download Word"
+  },
+  "cv_preview": {
+    "vi": "Xem trước bản {language}",
+    "en": "Preview the {language} edition"
+  },
+  "cv_language_vi": {
+    "vi": "tiếng Việt",
+    "en": "Vietnamese"
+  },
+  "cv_language_en": {
+    "vi": "tiếng Anh",
+    "en": "English"
+  },
+  "cv_meta": {
+    "vi": "{pages} trang · A4 · Cập nhật {date}",
+    "en": "{pages} pages · A4 · Updated {date}"
+  },
+  "cv_edit": {
+    "vi": "Word có thể chỉnh sửa; PDF sẵn sàng gửi và in.",
+    "en": "Editable Word document; PDF ready to share and print."
+  },
+  "cv_prev": {
+    "vi": "Trang trước",
+    "en": "Previous page"
+  },
+  "cv_next": {
+    "vi": "Trang sau",
+    "en": "Next page"
+  },
+  "cv_page_label": {
+    "vi": "Chọn trang",
+    "en": "Select page"
+  },
+  "cv_page": {
+    "vi": "Trang {page}/{total}",
+    "en": "Page {page}/{total}"
+  },
+  "cv_image_alt": {
+    "vi": "CV khoa học bản {language}, trang {page}/{total}",
+    "en": "Academic CV, {language} edition, page {page}/{total}"
+  },
+  "cv_open_pdf": {
+    "vi": "Mở PDF toàn màn hình",
+    "en": "Open full PDF"
+  },
+  "cv_download_named": {
+    "vi": "Tải {format} CV bản {language}",
+    "en": "Download {language} CV as {format}"
+  },
+  "cv_note": {
+    "vi": "Bản tiếng Anh giữ tên và nơi công bố gốc, kèm bản dịch tên công trình tiếng Việt để thuận tiện tra cứu.",
+    "en": "The English CV retains original publication titles and venues, with English translations of Vietnamese titles for reference."
+  },
+  "cv_fallback": {
+    "vi": "Chọn một trang để mở PDF ở trang tương ứng. Khi tắt JavaScript, toàn bộ trang xem trước vẫn hiển thị.",
+    "en": "Select a page image to open that page in the PDF. All preview pages remain available with JavaScript disabled."
+  },
+  "cv_cover_alt": {
+    "vi": "Trang đầu CV bản {language}",
+    "en": "First page of the {language} CV"
   }
 }

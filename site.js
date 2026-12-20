@@ -29,7 +29,7 @@
  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){closeMenu();toggle.focus();}});
  const navLinks=[...nav.querySelectorAll('a[href^="#"]')];
- const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ const sections=[...document.querySelectorAll('.academic-main > section[id]')];
  if('IntersectionObserver' in window&&sections.length){
   const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;navLinks.forEach(a=>{if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}},{rootMargin:'-12% 0px -62% 0px'});
   sections.forEach(section=>observer.observe(section));
@@ -75,6 +75,27 @@
   $('[data-reset-resources]').addEventListener('click',()=>{resourceQuery.value='';category='all';syncButtons();update();resourceQuery.focus();});syncButtons();update();
  }
  window.addEventListener('hashchange',updateLanguageLinks);updateLanguageLinks();
+ $$('[data-cv-reader]').forEach(reader=>{
+  const sheets=[...reader.querySelectorAll('[data-cv-sheet]')];
+  const select=reader.querySelector('[data-cv-select]');
+  const previous=reader.querySelector('[data-cv-prev]'),next=reader.querySelector('[data-cv-next]');
+  const status=reader.querySelector('[data-cv-status]');
+  let page=0;
+  const show=index=>{
+   page=Math.max(0,Math.min(sheets.length-1,index));
+   sheets.forEach((sheet,i)=>sheet.hidden=i!==page);
+   select.value=String(page);previous.disabled=page===0;next.disabled=page===sheets.length-1;
+   status.textContent=format('cv_page',{page:page+1,total:sheets.length});
+  };
+  select.addEventListener('change',()=>show(Number(select.value)));
+  previous.addEventListener('click',()=>show(page-1));next.addEventListener('click',()=>show(page+1));
+  reader.querySelector('[data-cv-controls]').hidden=false;show(0);
+ });
+ const revealCV=()=>{
+  const preview=$$('[data-cv-preview]').find(el=>'#'+el.id===location.hash);
+  if(preview){preview.open=true;preview.scrollIntoView({block:'start'});}
+ };
+ window.addEventListener('hashchange',revealCV);revealCV();
  let printDetails=[],printVisibility=[];
  window.addEventListener('beforeprint',()=>{printDetails=$$('main details').map(el=>[el,el.open]);printDetails.forEach(([el])=>el.open=true);printVisibility=$$('[data-publication],[data-resource],#earlier-publications').map(el=>[el,el.hidden]);printVisibility.forEach(([el])=>el.hidden=false);});
  window.addEventListener('afterprint',()=>{printDetails.forEach(([el,open])=>el.open=open);printVisibility.forEach(([el,hidden])=>el.hidden=hidden);updateLanguageLinks();});
