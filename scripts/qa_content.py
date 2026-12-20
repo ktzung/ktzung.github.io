@@ -2,7 +2,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
-import json,subprocess,hashlib
+import json,subprocess,hashlib,re
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
  def __init__(self,path):
@@ -27,7 +27,9 @@ for name,page in pages.items():
   if parts.scheme or parts.netloc:continue
   dest=(page.path.parent/unquote(parts.path)).resolve() if parts.path else page.path
   check(dest.is_file(),f'{name} local file: {url}')
-  if parts.fragment:
+  if parts.fragment and dest.suffix.lower()=='.pdf':
+   check(bool(re.fullmatch(r'page=[1-9]\d*',parts.fragment)),name+' PDF page fragment '+url)
+  elif parts.fragment:
    parsed=pages.get(str(dest.relative_to(ROOT))) or Page(dest)
    check(unquote(parts.fragment) in parsed.ids,f'{name} fragment: {url}')
 current='\n'.join((ROOT/p).read_text() for p in ['index.html','hoc-lieu.html'])

@@ -2,7 +2,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
-import json,hashlib,xml.etree.ElementTree as ET,zipfile
+import json,hashlib,xml.etree.ElementTree as ET,zipfile,re
 from build_site import Site,DATA,EN,UI,BASE
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
@@ -36,7 +36,9 @@ for name,page in pages.items():
    if parts.scheme or parts.netloc:continue
    target=(page.path.parent/unquote(parts.path)).resolve() if parts.path else page.path
    check(target.is_file(),f'{name} local {href}')
-   if parts.fragment:
+   if parts.fragment and target.suffix.lower()=='.pdf':
+    check(bool(re.fullmatch(r'page=[1-9]\d*',parts.fragment)),name+' PDF page fragment '+href)
+   elif parts.fragment:
     parsed=pages.get(str(target.relative_to(ROOT))) or Page(target)
     check(unquote(parts.fragment) in parsed.ids,f'{name} fragment {href}')
   if t=='img':check('alt' in a,name+' image alternative present')
