@@ -16,7 +16,7 @@ All content records have stable shared IDs. English translation coverage is stri
 
 Language links preserve page type, section fragment, query, selected year, resource category and the expanded older-publication section. The two languages use the same cross-language search index, including the original and translated titles/metadata. A keyword typed in English therefore continues to find the same record after switching to Vietnamese, and vice versa.
 
-Original scholarly titles and venues remain available in the English page and TXT export; the interface identifies translated bibliographic text as a reference translation. There is no added DOI, journal ranking, academic qualification, publication status or measured performance claim. The linked resource websites are external projects and retain their original languages.
+Bibliographic names are not free-translation fields. The verified edition uses the five original English titles, two publisher-supplied English-abstract titles for Vietnamese-language papers, and nine original Vietnamese titles. Six DOIs and corrected author/year/volume/issue/page metadata come from publisher and Crossref records, retained in the verification files. Vietnamese-language papers stay labelled Vietnamese even when the publisher provides an English abstract title. A build guard rejects invented English bibliographic names. No journal ranking, academic qualification or measured performance claim is added. The linked resource websites are external projects and retain their original languages.
 
 ## Translation references
 
@@ -25,7 +25,7 @@ Institution names were checked against official institutional pages:
 - [Thuyloi University: introduction](https://en.tlu.edu.vn/introduction).
 - [HUST School of Information and Communication Technology](https://soict.hust.edu.vn/en/).
 
-“Senior Lecturer” and “PhD Student” render the existing Vietnamese role description. No promotion to a doctoral degree or to PhD candidacy is implied. Publication metadata otherwise remains the authored data already present in the profile; this release is not an independent bibliography audit.
+“Senior Lecturer” and “PhD Student” render the existing Vietnamese role description. No promotion to a doctoral degree or to PhD candidacy is implied. The first bilingual release inherited the profile bibliography. The verified CV edition now records a separate metadata audit in `docs/publication-verification.md`, with five older records still awaiting a primary source and one contents-title variant explicitly unresolved.
 
 ## Verification scope
 

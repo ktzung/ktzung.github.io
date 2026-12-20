@@ -22,7 +22,7 @@ Nút VI/EN hiện trên cả bốn trang. Chuyển ngôn ngữ giữ loại tran
 
 `_source_hashes` trong bản dịch lưu SHA256 các trường gốc đã được rà soát. Khi đổi nội dung tiếng Việt, cần cập nhật bản dịch tương ứng và dấu vết nguồn sau khi kiểm tra ý nghĩa. Không tự làm mới hash để bỏ qua bước dịch. Các trường chung như URL/tác giả/năm không cần dịch; thay đổi của chúng đi vào cả hai phiên bản khi build.
 
-Với công trình tiếng Việt, bản tiếng Anh dùng tên/nơi công bố đã dịch để tra cứu và giữ thông tin thư mục gốc trong mục “Original bibliographic entry”. Tên tác giả, tên gốc, năm và thông tin ISBN/ISSN được giữ; không bổ sung DOI, h-index hoặc xếp hạng chưa được cung cấp. Danh mục song ngữ không có nghĩa là 47 website học liệu liên kết đã được dịch; mỗi website đích giữ ngôn ngữ riêng, được nêu rõ ngay trên danh mục.
+Tên bài và nơi công bố là dữ liệu thư mục, không được tự dịch. Bản tiếng Anh dùng tên gốc của 5 bài tiếng Anh, thêm đúng 2 tên tiếng Anh in trong tóm tắt của nhà xuất bản cho bài tiếng Việt; 9 tên còn lại được giữ bằng tiếng Việt. Sáu DOI, tác giả, tập/số/trang được đối chiếu Crossref và nguồn gốc; riêng FedDC dùng năm số tạp chí 2025, ghi riêng ngày trực tuyến 2024-12-02. `data/publication-verification.json` lưu quyết định từng mục, `data/publication-sources.json` giữ các trường metadata thực đã lấy từ Crossref. Năm mục cũ còn chờ nguồn sơ cấp và một mục có biến thể chính tả ở mục lục được ghi rõ; không tự bổ sung dữ kiện thiếu hoặc xếp hạng. Danh mục song ngữ không có nghĩa là 47 website học liệu liên kết đã được dịch; mỗi website đích giữ ngôn ngữ riêng, được nêu rõ ngay trên danh mục.
 
 ## Đồ hoạ và giao diện
 
@@ -37,15 +37,17 @@ python3 scripts/build_graphics.py  # chỉ cần khi sửa minh hoạ
 python3 scripts/build_site.py
 python3 scripts/qa_content.py
 python3 scripts/qa_bilingual.py
+python3 scripts/qa_cv.py
+python3 scripts/qa_publication_sources.py
 node --check site.js
 python3 -m http.server 8794 --bind 127.0.0.1
 ```
 
-Mở http://127.0.0.1:8794/. Kiểm tra cả hai trang của mỗi ngôn ngữ, nút VI/EN ở màn hình nhỏ, bàn phím, tìm kiếm, bộ lọc, trạng thái rỗng và chuyển ngôn ngữ trong lúc đang lọc. Bằng chứng chạy thử nằm trong `.build/` (không xuất bản). Bản có CV đạt 312 kiểm tra nội dung/liên kết/bản lưu, 664 kiểm tra song ngữ/tài nguyên và 604 kiểm tra CV. Lượt kiểm tra giao diện song ngữ trước đó bao phủ bốn trang ở sáu kích thước, gồm điện thoại nhỏ và nằm ngang; phần CV được kiểm tra thêm 23 thao tác và tám cấu hình màn hình, ghi ở `docs/academic-cv.md`. Những kiểm tra này không chứng nhận toàn bộ nội dung học thuật hoặc tình trạng hoạt động của các website đích.
+Mở http://127.0.0.1:8794/. Kiểm tra cả hai trang của mỗi ngôn ngữ, nút VI/EN ở màn hình nhỏ, bàn phím, tìm kiếm, bộ lọc, trạng thái rỗng và chuyển ngôn ngữ trong lúc đang lọc. Bằng chứng chạy thử nằm trong `.build/` (không xuất bản). Bản đối chiếu thư mục đạt 320 kiểm tra nội dung/liên kết/bản lưu, 720 kiểm tra song ngữ/tài nguyên, 645 kiểm tra CV và 180 kiểm tra nguồn công bố. Lượt kiểm tra giao diện song ngữ trước đó bao phủ bốn trang ở sáu kích thước, gồm điện thoại nhỏ và nằm ngang; phần CV được kiểm tra thêm 23 thao tác và tám cấu hình màn hình, ghi ở `docs/academic-cv.md`. Những kiểm tra này không chứng nhận toàn bộ nội dung học thuật hoặc tình trạng hoạt động của các website đích.
 
-CV khoa học có hai bản Việt/Anh, mỗi bản 6 trang A4, với Word có thể chỉnh sửa và PDF xuất từ chính bản Word. Mục `#cv` có bốn liên kết tải trực tiếp, ảnh trang đầu và khung xem trước chuyển từng trang; không phụ thuộc trình đọc PDF nhúng hoặc dịch vụ bên ngoài. Xem trước thu gọn khi vào hồ sơ, mở qua liên kết trên từng thẻ; liên kết sâu `#cv-preview-vi` và `#cv-preview-en` mở đúng bản. Nút VI/EN giữ mục CV đang xem. Khi tắt JavaScript, các nút tải, liên kết PDF và toàn bộ ảnh trang trong mục mở rộng vẫn sử dụng được.
+CV khoa học có hai bản Việt/Anh, mỗi bản 7 trang A4, với Word có thể chỉnh sửa và PDF xuất từ chính bản Word. Mục `#cv` có bốn liên kết tải trực tiếp, ảnh trang đầu và khung xem trước chuyển từng trang; không phụ thuộc trình đọc PDF nhúng hoặc dịch vụ bên ngoài. Xem trước thu gọn khi vào hồ sơ, mở qua liên kết trên từng thẻ; liên kết sâu `#cv-preview-vi` và `#cv-preview-en` mở đúng bản. Nút VI/EN giữ mục CV đang xem. Khi tắt JavaScript, các nút tải, liên kết PDF và toàn bộ ảnh trang trong mục mở rộng vẫn sử dụng được.
 
-CV kế thừa dữ liệu đã kiểm tra của website: đủ 16 công trình, 5 đề tài, 4 mục đào tạo, 2 mục công tác, 3 hướng nghiên cứu, 5 chủ đề giảng dạy và 19 học liệu tiêu biểu; dẫn tới danh mục đầy đủ 47 học liệu. Thông tin thư mục gốc được giữ trong cả hai CV; bản tiếng Anh thêm bản dịch tên công trình tiếng Việt. Không tự điền danh sách tác giả còn thiếu, bằng cấp hoặc chỉ số trích dẫn. Quy trình tái tạo và kiểm tra ở `docs/academic-cv.md`.
+CV kế thừa dữ liệu đã kiểm tra của website: đủ 16 công trình, 5 đề tài, 4 mục đào tạo, 2 mục công tác, 3 hướng nghiên cứu, 5 chủ đề giảng dạy và 19 học liệu tiêu biểu; dẫn tới danh mục đầy đủ 47 học liệu. Tên bài và nơi công bố theo bản gốc; tên tiếng Anh bổ sung chỉ dùng khi nhà xuất bản đã in trong bài. Các liên kết DOI/bản ghi nguồn được giữ trong Word và PDF. Phiên bản đã đối chiếu đặt tại `assets/cv/2026-12-20/verified-v2/`; các tệp 6 trang trước đó giữ nguyên liên kết và byte dữ liệu, có thêm bản lưu toàn bộ tại `archive/academic-cv-v1-2026-12-20.zip`. Không tự điền danh sách tác giả còn thiếu, bằng cấp hoặc chỉ số trích dẫn. Quy trình tái tạo và kiểm tra ở `docs/academic-cv.md`.
 
 Nút in hồ sơ cũ vẫn dùng hộp thoại in của trình duyệt. `beforeprint` mở toàn bộ công trình và thông tin gốc, kể cả khi đang lọc; sau in khôi phục trạng thái. Phần CV tải về được loại khỏi bản in trang web để tránh lặp các trang xem trước.
 
