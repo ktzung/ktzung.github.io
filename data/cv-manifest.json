@@ -1,12 +1,14 @@
 {
   "release": "2026-12-20",
-  "edition": "verified-v2",
+  "edition": "verified-v3",
   "sources": {
-    "data/profile.json": "94f7b179453d7721a5255522b5b044b463324df3173de90d7f847463bfbcff90",
-    "data/profile.en.json": "7c3c5e4cf0af74861368d4c2ffff8198f7c2d98b6956a06b0882d0b026b45305",
-    "data/cv.json": "e1c0c853caf46016987be06b1948681a99915c5713c552f13b29f39adb3139f0",
-    "data/publication-verification.json": "10bb7f958a966ae8f312e45ace993843463427662c461c6aa8b4652ee38d94a3",
-    "scripts/build_cv.py": "7c9c1b9be1e1de61a24f00aa853a20ef84ad1aafb7eb7ebd3582d7a62ffb30eb"
+    "data/profile.json": "ce0f2b43a84d3d35f9fb62552ff49f3de48361954b401a46ae2cde0b16c87e58",
+    "data/profile.en.json": "441aa23f3906b465458c0f77cd0d7ebf7897cddb90bfa2f0419a19db9a4f9af3",
+    "data/cv.json": "ab348c93e60c17f7c505b09cd4818796036ddf9fd724bbc8752a2c99ff130fec",
+    "data/publication-verification.json": "02f237e9f441a4aee08f754a4825c658f90b860b70305207f469d3557638872a",
+    "data/interface.json": "3ea1daa199c3b8275824d88cd1aeb7aafd1bbd05f6e2c5fce7480a2a4d41c4af",
+    "scripts/build_cv.py": "d0cff0d3d896df485d98de10fe43f6fc901136507367a12476806ab6e5d38583",
+    "scripts/build_site.py": "a31fe1532e65f5be0be2dbe42e4e0d1429fcccb30216fec32a78627bbc313335"
   },
   "record_ids": {
     "research": [
@@ -81,118 +83,118 @@
   "documents": {
     "vi": {
       "pages": 7,
-      "cover": "assets/cv/2026-12-20/verified-v2/vi-cover.webp",
+      "cover": "assets/cv/2026-12-20/verified-v3/vi-cover.webp",
       "previews": [
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-01.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-01.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "b1865f54f3f9a9b215c056ac004d30b96ece43e0a529f4055b363241c611d481"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-02.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-02.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "26dfa79e0c4fa75dc43616dd4c4215485ca95cbb3a126ac842f9164bdcf57b80"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-03.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-03.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "49b204eeea9f4d791b33257605609f7ec0173cb748c2e5eec30429ec936ae9a9"
+          "sha256": "48bb75506b20138955bf07615f4fa7483ec07bec1f4fe79cc6c67c7d27e2b6e5"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-04.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-04.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "4ca23267e6c8fafffcd56f25e0f187526c3f2537db998988d7e3e5ddb12ff243"
+          "sha256": "63413c4681154eda5640475f038a24cec9b06a767e5c717543393c988e02ac17"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-05.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-05.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "6100b8982ed250cec085d6d1be5271ce9b7e487c9eb4c15dbbb4e5de054f2623"
+          "sha256": "e1e79d7b71c6882326a8f6af3238a7b690829bb8cd9c674da91f8454da64a47a"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-06.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-06.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "d90f357325224f077201c3b8e47c7fb5e8bb675a1f070132f3f8190752dd7c7f"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/vi-page-07.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/vi-page-07.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "f7fd89bb7edfa3da956f821305cbf734315777d0603eadae57f83689b850d910"
         }
       ],
       "docx": {
-        "path": "assets/cv/2026-12-20/verified-v2/kieu-tuan-dung-academic-cv-vi.docx",
-        "bytes": 44539,
-        "sha256": "9a734d5774d3efb19767b9333b230012e1bccf26aa574933ead4472474952d3a"
+        "path": "assets/cv/2026-12-20/verified-v3/kieu-tuan-dung-academic-cv-vi.docx",
+        "bytes": 44932,
+        "sha256": "bc5fc0758bba8d741de057a8046e16a086b0b50f0ac07e531a9735a72132c1dd"
       },
       "pdf": {
-        "path": "assets/cv/2026-12-20/verified-v2/kieu-tuan-dung-academic-cv-vi.pdf",
-        "bytes": 250592,
-        "sha256": "5a2e36b8e8ef9c6314e26328887fbe24b7b7993abeee865ce5a59e86e195c53a"
+        "path": "assets/cv/2026-12-20/verified-v3/kieu-tuan-dung-academic-cv-vi.pdf",
+        "bytes": 263949,
+        "sha256": "9811bafa31628cb3754b0fb9560fb60dfe54cd453b092c42645e46643fb6e4c6"
       }
     },
     "en": {
       "pages": 7,
-      "cover": "assets/cv/2026-12-20/verified-v2/en-cover.webp",
+      "cover": "assets/cv/2026-12-20/verified-v3/en-cover.webp",
       "previews": [
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-01.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-01.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "bd01b7612c36b9cf5f53a2b24e238f35c12141237c8999c76cd3e80331203d13"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-02.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-02.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "b45db539b885a41f81a07f23389c1c31357d5b76e4ea9ae00a5d2d9c7dcfe8e9"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-03.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-03.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "4fc79c5a4afd6a7de3018fbc84d1d77b0fb696d02054ec5f956817f0f0c420bc"
+          "sha256": "cff376501c1077bb5997703cd37bdfc55144fd0d85af4c04a3f4509fb43d756d"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-04.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-04.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "1f94fe001c4f267f073769176e71861bd65cfa1c6236e97cbcb297aa43f342e8"
+          "sha256": "df48288ceb4531cbfbc4a3deadf6a55d540304b6071daf69dfe4cdd958af3b77"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-05.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-05.webp",
           "width": 1120,
           "height": 1584,
-          "sha256": "e8b714e8d5717a8ef71689ed10b67a9ef5419acb2eeaa58a8b745cd20f5710cf"
+          "sha256": "e9aec3fbd8bc011d7463cf4b3df4c992880328eb9a1c25e5022b596d338f832f"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-06.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-06.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "d0692b366537f1fec48cd6cc48c205c1dcea2b3ed141ea77541df5058ccea490"
         },
         {
-          "path": "assets/cv/2026-12-20/verified-v2/en-page-07.webp",
+          "path": "assets/cv/2026-12-20/verified-v3/en-page-07.webp",
           "width": 1120,
           "height": 1584,
           "sha256": "d064e05bc7fd4dfb7100293c144a1df0ee1dfb2825289d5528886aa75a311e1d"
         }
       ],
       "docx": {
-        "path": "assets/cv/2026-12-20/verified-v2/kieu-tuan-dung-academic-cv-en.docx",
-        "bytes": 44695,
-        "sha256": "af269738dd9f403e33eb797376babae94c96cf11737f667a5b610b0da3bd6a16"
+        "path": "assets/cv/2026-12-20/verified-v3/kieu-tuan-dung-academic-cv-en.docx",
+        "bytes": 45131,
+        "sha256": "3d5d1af28523d2d884179235563150a8c997fb4a8ab01b525023e23bb6ed9f03"
       },
       "pdf": {
-        "path": "assets/cv/2026-12-20/verified-v2/kieu-tuan-dung-academic-cv-en.pdf",
-        "bytes": 230489,
-        "sha256": "acd1db4d364f7e8f11f237c166d54d9cfdc5124e8b9f82d1598f0714933678a7"
+        "path": "assets/cv/2026-12-20/verified-v3/kieu-tuan-dung-academic-cv-en.pdf",
+        "bytes": 242374,
+        "sha256": "b47f82975078be7aad25081e429f8ac9baff1549f82db5d6b7ea8062e34ce3db"
       }
     }
   }

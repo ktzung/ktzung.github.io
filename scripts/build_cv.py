@@ -12,7 +12,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.opc.constants import RELATIONSHIP_TYPE as RT
-from build_site import Site, DATA, EN, BASE, ORCID, SCHOLAR, ROOT
+from build_site import Site, DATA, EN, BASE, ORCID, SCHOLAR, ROOT, UI, PUBLICATION_AUDIT, publication_source_key
 
 CONFIG = json.loads((ROOT / 'data/cv.json').read_text())
 OUT = ROOT / 'assets/cv' / CONFIG['release'] / CONFIG.get('edition','')
@@ -26,7 +26,7 @@ LABELS = {
   'pub_older':'Công bố khoa học: 2011–2020', 'projects':'Đề tài nghiên cứu',
   'resources':'Học liệu và phần mềm giáo dục tiêu biểu',
   'resources_note':'{selected} sản phẩm tiêu biểu; danh mục đầy đủ gồm {total} học liệu được cập nhật tại:',
-  'bibliography':'Tên bài giữ theo bản gốc; tên tiếng Anh bổ sung chỉ lấy từ nhà xuất bản. Liên kết nguồn đính kèm các mục đã đối chiếu; mục còn chờ nguồn sơ cấp được ghi “Theo hồ sơ hiện có”.',
+  'bibliography':'Tên bài giữ theo bản gốc; tên tiếng Anh bổ sung chỉ lấy từ nhà xuất bản. Nguồn thứ cấp và các điểm chưa xác minh được ghi rõ ngay tại từng mục.',
   'source':'Bản ghi nguồn', 'supplied':'Theo hồ sơ hiện có', 'official_english':'Tên tiếng Anh trong tóm tắt của nhà xuất bản; bài viết bằng tiếng Việt:',
   'online':'Trực tuyến: {date}; năm theo số tạp chí: {year}.',
   'continued':'(tiếp theo)', 'updated':'Cập nhật', 'page':'Trang',
@@ -41,7 +41,7 @@ LABELS = {
   'pub_recent':'Publications: 2024–2026', 'pub_older':'Publications: 2011–2020',
   'projects':'Research projects', 'resources':'Selected educational resources and software',
   'resources_note':'{selected} selected resources; the complete catalogue of {total} resources is available at:',
-  'bibliography':'Titles follow the original publication or the publisher’s English title. Source links identify matched records. Entries awaiting a primary source are marked “Supplied profile record” and retain their original Vietnamese titles.',
+  'bibliography':'Titles follow the original publication or the publisher’s English title. Secondary copies and unresolved bibliographic details are explicitly labelled at the relevant entry.',
   'source':'Source record', 'supplied':'Supplied profile record', 'official_english':'English title in the publisher’s abstract; the paper is in Vietnamese:',
   'online':'First online: {date}; journal issue year: {year}.',
   'continued':'(continued)', 'updated':'Updated', 'page':'Page',
@@ -99,8 +99,10 @@ def publication(doc, record, original, number, lang):
  if original.get('published_online'):para(doc,LABELS[lang]['online'].format(date=original['published_online'],year=original['year']),after=2,size=9,color=GRAY,keep=True)
  p=para(doc,after=10,size=9,color=GRAY)
  if original.get('doi'):link(p,'DOI: '+original['doi'],'https://doi.org/'+original['doi'],9)
- elif original.get('url'):link(p,LABELS[lang]['source'],original['url'],9)
+ elif original.get('url'):link(p,UI[publication_source_key(original['id'])][lang],original['url'],9)
  else:style_run(p.add_run(LABELS[lang]['supplied']),9,color=GRAY)
+ note=PUBLICATION_AUDIT['entries'][original['id']].get('public_note',{}).get(lang)
+ if note:style_run(p.add_run('\n'+note),9,color=GRAY,italic=True)
 
 def create(lang):
  site=Site(lang); tr=LABELS[lang]; profile=DATA if lang=='vi' else EN
@@ -204,7 +206,7 @@ def create(lang):
 if __name__=='__main__':
  for lang in ['vi','en']: create(lang)
  from hashlib import sha256
- source_files=['data/profile.json','data/profile.en.json','data/cv.json','data/publication-verification.json','scripts/build_cv.py']
+ source_files=['data/profile.json','data/profile.en.json','data/cv.json','data/publication-verification.json','data/interface.json','scripts/build_cv.py','scripts/build_site.py']
  state={'sources':{name:sha256((ROOT/name).read_bytes()).hexdigest() for name in source_files},
         'docx':{lang:sha256((OUT/f'kieu-tuan-dung-academic-cv-{lang}.docx').read_bytes()).hexdigest() for lang in ['vi','en']}}
  (ROOT/'.build/cv').mkdir(parents=True,exist_ok=True)

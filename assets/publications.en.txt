@@ -69,19 +69,22 @@ DOI: https://doi.org/10.15625/vap.2019.00055
 Source record: https://vap.ac.vn/Portals/0/TuyenTap/2020/4/18/fa7f0835392b41f4a4751e1593be09f5/56-36.pdf
 
 2019 · Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle
-Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi
+Kiều Tuấn Dũng
+Tuyển tập Hội nghị Khoa học thường niên năm 2019, Trường Đại học Thủy lợi, tr. 219–221; ISBN 978-604-82-2981-8
 Paper in Vietnamese
-Supplied profile record
+Source record: https://hoithaokhcn.tlu.edu.vn/Portals/7/2019/071.pdf
 
 2018 · Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới
-Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+Phạm Tuấn Minh, Kiều Tuấn Dũng, Nguyễn Thị Phương Thảo
+Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 184–186; ISBN 978-604-82-2548-3
 Paper in Vietnamese
-Supplied profile record
+Source record: https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/059.pdf
 
 2018 · Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán
-Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi
+Kiều Tuấn Dũng, Nguyễn Thanh Tùng
+Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 187–189; ISBN 978-604-82-2548-3
 Paper in Vietnamese
-Supplied profile record
+Source record: https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/060.pdf
 
 2017 · Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi
 Kiều Tuấn Dũng, Nguyễn Quỳnh Diệp
@@ -105,8 +108,11 @@ Source record: https://hoithaoquocgiacntt.ac.vn/data/Hoithao%4016_2013_Kyyeu_Muc
 Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)
 Paper in Vietnamese
 Supplied profile record
+The supplied 2013 journal record remains unverified. HNUE lists a similarly titled 2012 conference paper; their identity has not been established.
 
 2011 · Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh
-Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)
+Bùi Hải Bằng, Kiều Tuấn Dũng, Đỗ Như Long, Vũ Xuân Bảo
+JOURNAL OF SCIENCE OF HNUE, FIT., 2011, Vol. 56, pp. 124–136
 Paper in Vietnamese
-Supplied profile record
+Article copy (secondary source): https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/
+Authors, volume and pages transcribed from a secondary copy; publisher verification remains pending.

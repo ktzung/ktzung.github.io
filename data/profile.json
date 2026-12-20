@@ -88,26 +88,29 @@
     {
       "id": "pub-09",
       "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
-      "authors": "",
-      "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi",
+      "authors": "Kiều Tuấn Dũng",
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2019, Trường Đại học Thủy lợi, tr. 219–221; ISBN 978-604-82-2981-8",
       "year": "2019",
-      "language": "vi"
+      "language": "vi",
+      "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2019/071.pdf"
     },
     {
       "id": "pub-10",
       "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
-      "authors": "",
-      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+      "authors": "Phạm Tuấn Minh, Kiều Tuấn Dũng, Nguyễn Thị Phương Thảo",
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 184–186; ISBN 978-604-82-2548-3",
       "year": "2018",
-      "language": "vi"
+      "language": "vi",
+      "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/059.pdf"
     },
     {
       "id": "pub-11",
       "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
-      "authors": "",
-      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+      "authors": "Kiều Tuấn Dũng, Nguyễn Thanh Tùng",
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 187–189; ISBN 978-604-82-2548-3",
       "year": "2018",
-      "language": "vi"
+      "language": "vi",
+      "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/060.pdf"
     },
     {
       "id": "pub-12",
@@ -147,10 +150,11 @@
     {
       "id": "pub-16",
       "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
-      "authors": "",
-      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)",
+      "authors": "Bùi Hải Bằng, Kiều Tuấn Dũng, Đỗ Như Long, Vũ Xuân Bảo",
+      "venue": "JOURNAL OF SCIENCE OF HNUE, FIT., 2011, Vol. 56, pp. 124–136",
       "year": "2011",
-      "language": "vi"
+      "language": "vi",
+      "url": "https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/"
     }
   ],
   "projects": [

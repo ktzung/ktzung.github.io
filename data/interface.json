@@ -514,5 +514,13 @@
   "publication_audit": {
     "vi": "Ghi chú đối chiếu thư mục",
     "en": "Bibliographic verification notes"
+  },
+  "publication_secondary": {
+    "vi": "Bản sao bài báo (nguồn thứ cấp)",
+    "en": "Article copy (secondary source)"
+  },
+  "cv_previous_v2": {
+    "vi": "Tải bản lưu website và CV verified-v2",
+    "en": "Download the verified-v2 website and CV archive"
   }
 }

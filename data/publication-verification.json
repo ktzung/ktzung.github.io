@@ -366,11 +366,37 @@
       "publisher_english_title": "USING MACHINE LEARNING MODELS TO SUPPORT THE FORECAST OF HYDRAULIC, HYDROLOGY FORECAST ON BAC HUNG HAI"
     },
     "pub-09": {
-      "status": "needs_primary_source",
+      "status": "publisher_verified",
       "title_policy": "original_vietnamese",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2019/071.pdf",
+          "kind": "publisher_PDF",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "pages",
+            "ISBN"
+          ],
+          "location": "PDF pages 1–3; printed pages 219–221"
+        },
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/DesktopModules/cmsview/api/article/list?PortalId=7&GroupId=81&Keyword=&PageIndex=1&PageSize=500",
+          "kind": "official_conference_catalogue",
+          "verified_fields": [
+            "title",
+            "authors",
+            "first_page",
+            "article_file"
+          ],
+          "article_id": 2561
+        }
+      ],
       "notes": [
-        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+        "Publisher-hosted three-page PDF and official public conference catalogue match the title and complete author order. Printed pages 219–221; ISBN 978-604-82-2981-8. No publisher-supplied English title was found, so the Vietnamese title is retained in both languages.",
+        "No DOI for this article was identified in the publisher PDF or the Crossref title lookup. A DOI in a reference list is not an identifier for the citing paper."
       ],
       "previous": {
         "profile": {
@@ -385,14 +411,54 @@
           "venue": "2019 Annual Scientific Conference — Thuyloi University"
         }
       },
-      "record_sha256": "16a088221aa44e49f6c52cf77e9e78fa7701bf0da0c55c1884add89f1321006e"
+      "record_sha256": "d190645f927ec95ce5b59b8c870b0c63a52eecf75610a8cff5e47bfb516eb40c",
+      "revisions": [
+        {
+          "edition": "verified-v2",
+          "profile": {
+            "id": "pub-09",
+            "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
+            "authors": "",
+            "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi",
+            "year": "2019",
+            "language": "vi"
+          },
+          "status": "needs_primary_source"
+        }
+      ]
     },
     "pub-10": {
-      "status": "needs_primary_source",
+      "status": "publisher_verified",
       "title_policy": "original_vietnamese",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/059.pdf",
+          "kind": "publisher_PDF",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "pages",
+            "ISBN"
+          ],
+          "location": "PDF pages 1–3; printed pages 184–186"
+        },
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/DesktopModules/cmsview/api/article/list?PortalId=7&GroupId=80&Keyword=&PageIndex=1&PageSize=500",
+          "kind": "official_conference_catalogue",
+          "verified_fields": [
+            "title",
+            "authors",
+            "first_page",
+            "article_file"
+          ],
+          "article_id": 2350
+        }
+      ],
       "notes": [
-        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+        "Publisher-hosted three-page PDF and official public conference catalogue match the title and complete author order. Printed pages 184–186; ISBN 978-604-82-2548-3. No publisher-supplied English title was found, so the Vietnamese title is retained in both languages.",
+        "No DOI for this article was identified in the publisher PDF or the Crossref title lookup. A DOI in a reference list is not an identifier for the citing paper."
       ],
       "previous": {
         "profile": {
@@ -407,14 +473,54 @@
           "venue": "2018 Annual Scientific Conference — Thuyloi University"
         }
       },
-      "record_sha256": "32a26cc00b79a69643ec3e46c2f83366910e227f134f184bae7228b0bc9483d8"
+      "record_sha256": "87e588f65df5ec4e175346a418fe928268dd871bd251fb3528ad1f980fa674c7",
+      "revisions": [
+        {
+          "edition": "verified-v2",
+          "profile": {
+            "id": "pub-10",
+            "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
+            "authors": "",
+            "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+            "year": "2018",
+            "language": "vi"
+          },
+          "status": "needs_primary_source"
+        }
+      ]
     },
     "pub-11": {
-      "status": "needs_primary_source",
+      "status": "publisher_verified",
       "title_policy": "original_vietnamese",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/Portals/7/2018/060.pdf",
+          "kind": "publisher_PDF",
+          "verified_fields": [
+            "title",
+            "authors",
+            "year",
+            "venue",
+            "pages",
+            "ISBN"
+          ],
+          "location": "PDF pages 1–3; printed pages 187–189"
+        },
+        {
+          "url": "https://hoithaokhcn.tlu.edu.vn/DesktopModules/cmsview/api/article/list?PortalId=7&GroupId=80&Keyword=&PageIndex=1&PageSize=500",
+          "kind": "official_conference_catalogue",
+          "verified_fields": [
+            "title",
+            "authors",
+            "first_page",
+            "article_file"
+          ],
+          "article_id": 2351
+        }
+      ],
       "notes": [
-        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+        "Publisher-hosted three-page PDF and official public conference catalogue match the title and complete author order. Printed pages 187–189; ISBN 978-604-82-2548-3. No publisher-supplied English title was found, so the Vietnamese title is retained in both languages.",
+        "No DOI for this article was identified in the publisher PDF or the Crossref title lookup. A DOI in a reference list is not an identifier for the citing paper."
       ],
       "previous": {
         "profile": {
@@ -429,8 +535,22 @@
           "venue": "2018 Annual Scientific Conference — Thuyloi University"
         }
       },
-      "record_sha256": "d20880bce72a472ec6f4029e407f7e9993d8da9a645c01e9c5b5d08d058d2f7c",
-      "secondary_discovery": "https://thuvienso.net/document/view/xay-dung-he-thong-hop-tac-nghien-cuu-thong-qua-viec-chia-se-du-lieu-va-tai-nguyen-tinh-toan-35420"
+      "record_sha256": "7f8c8e28b66aff622b61cd2a767e4699dec0bc23067addc052a31bd52b7f8cc6",
+      "secondary_discovery": "https://thuvienso.net/document/view/xay-dung-he-thong-hop-tac-nghien-cuu-thong-qua-viec-chia-se-du-lieu-va-tai-nguyen-tinh-toan-35420",
+      "revisions": [
+        {
+          "edition": "verified-v2",
+          "profile": {
+            "id": "pub-11",
+            "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
+            "authors": "",
+            "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+            "year": "2018",
+            "language": "vi"
+          },
+          "status": "needs_primary_source"
+        }
+      ]
     },
     "pub-12": {
       "status": "official_record_matched",
@@ -529,9 +649,17 @@
     "pub-15": {
       "status": "needs_primary_source",
       "title_policy": "original_vietnamese",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://hnue.edu.vn/tin-tuc/6392?page=8",
+          "kind": "official_related_record_not_identity_confirmed",
+          "verified_fields": [],
+          "location": "Conference table of contents, item 16, printed first page 108; event 24 April 2012."
+        }
+      ],
       "notes": [
-        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+        "An official HNUE announcement for the 24 April 2012 young-researcher conference lists a closely titled paper by Kiều Tuấn Dũng, Nguyễn Thế Lộc and Phạm Ngọc Hùng, starting on page 108. The supplied profile instead identifies a 2013 journal paper with a shorter title. The source does not establish that they are the same publication.",
+        "Do not merge the 2012 conference entry into the 2013 journal entry or copy its author list/year/pages into this record. The original 2013 record is retained and labelled unverified. No matching DOI was found in the constrained Crossref title/author lookup."
       ],
       "previous": {
         "profile": {
@@ -546,14 +674,47 @@
           "venue": "Journal of Science — Hanoi National University of Education (2013)"
         }
       },
-      "record_sha256": "ff756bc655fe2e5c7ae03cff0de5b3493af45a640bc06d84326a61a438ecb48c"
+      "record_sha256": "ff756bc655fe2e5c7ae03cff0de5b3493af45a640bc06d84326a61a438ecb48c",
+      "candidate": {
+        "title": "Bài toán lập lịch chu trình công việc (Workflow) trong môi trường điện toán đám mây",
+        "authors": [
+          "Kiều Tuấn Dũng",
+          "Nguyễn Thế Lộc",
+          "Phạm Ngọc Hùng"
+        ],
+        "event": "Hội thảo khoa học của cán bộ trẻ lần thứ V, Trường Đại học Sư phạm Hà Nội",
+        "event_date": "2012-04-24",
+        "first_page": "108",
+        "url": "https://hnue.edu.vn/tin-tuc/6392?page=8",
+        "identity_confirmed": false
+      },
+      "public_note": {
+        "vi": "Chưa xác minh bản ghi tạp chí năm 2013. HNUE có bài hội thảo gần tên năm 2012; chưa đủ căn cứ gộp hai bản ghi.",
+        "en": "The supplied 2013 journal record remains unverified. HNUE lists a similarly titled 2012 conference paper; their identity has not been established."
+      }
     },
     "pub-16": {
       "status": "needs_primary_source",
       "title_policy": "original_vietnamese",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/",
+          "kind": "secondary_article_transcription",
+          "verified_fields": [],
+          "transcribed_fields": [
+            "title",
+            "author_byline",
+            "year",
+            "journal_header",
+            "volume",
+            "pages"
+          ],
+          "location": "Public text reproducing the article header and byline; publisher original not obtained."
+        }
+      ],
       "notes": [
-        "No matching publisher/institutional primary article or contents record was confirmed in this pass. Retained the supplied Vietnamese record; removed the unsourced English title/venue translation. Missing authors/DOI are not invented."
+        "The public mirror reproduces the article header: JOURNAL OF SCIENCE OF HNUE FIT., 2011, Vol. 56, pp. 124–136, and the ordered byline Bùi Hải Bằng; Kiều Tuấn Dũng; Đỗ Như Long; Vũ Xuân Bảo. These fields are transcribed with an explicit secondary-source label; this is not publisher verification.",
+        "The current HNUE journal archive and faculty publication lists did not yield a matching primary record. The former stdb.hnue.edu.vn host did not resolve during this check. No issue number or DOI is inferred. A Crossref title/year lookup returned no matching work."
       ],
       "previous": {
         "profile": {
@@ -568,8 +729,79 @@
           "venue": "Journal of Science — Hanoi National University of Education (2011)"
         }
       },
-      "record_sha256": "94c33a34a819cc957b41ac375420226208fecd951e18447b72e44c8b6c214de4",
-      "secondary_discovery": "https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/"
+      "record_sha256": "7ad389a08b3e85933a7fffc7e06fdc8f50bd8277ab3876b40a737a14c0c05362",
+      "secondary_discovery": "https://timtailieu.vn/tai-lieu/tan-cong-lo-den-va-giai-phap-chong-lai-tan-cong-lo-den-trong-mang-khong-day-mesh-62668/",
+      "revisions": [
+        {
+          "edition": "verified-v2",
+          "profile": {
+            "id": "pub-16",
+            "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
+            "authors": "",
+            "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)",
+            "year": "2011",
+            "language": "vi"
+          },
+          "status": "needs_primary_source"
+        }
+      ],
+      "public_note": {
+        "vi": "Tác giả, tập và trang chép từ bản sao trên nguồn thứ cấp; chưa xác minh tại nhà xuất bản.",
+        "en": "Authors, volume and pages transcribed from a secondary copy; publisher verification remains pending."
+      }
     }
+  },
+  "continuation": {
+    "baseline_commit": "078a80fd5739058970446e76ec483b29ffd1e428",
+    "edition": "verified-v3",
+    "checked_date": "2026-12-20",
+    "requested_ids": [
+      "pub-09",
+      "pub-10",
+      "pub-11",
+      "pub-15",
+      "pub-16"
+    ],
+    "new_primary_verified": [
+      "pub-09",
+      "pub-10",
+      "pub-11"
+    ],
+    "still_needs_primary_source": [
+      "pub-15",
+      "pub-16"
+    ],
+    "doi_lookups": [
+      {
+        "id": "pub-09",
+        "query_url": "https://api.crossref.org/works?query.bibliographic=T%C3%ADch+h%E1%BB%A3p+c%C3%B4ng+c%E1%BB%A5+h%E1%BB%97+tr%E1%BB%A3+gi%E1%BA%A3ng+d%E1%BA%A1y+v%C3%A0+h%E1%BB%8Dc+t%E1%BA%ADp+c%C3%A1c+m%C3%B4n+l%E1%BA%ADp+tr%C3%ACnh+v%C3%A0o+Moodle&rows=5&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title",
+        "response_snapshot_sha256": "a92bc5838b20d26ef6efc5d811993f13ed9e2496bd29ffa294d5a2c9fc2bb278",
+        "outcome": "No matching work among the returned results; this limited lookup is not proof that a DOI does not exist."
+      },
+      {
+        "id": "pub-10",
+        "query_url": "https://api.crossref.org/works?query.bibliographic=M%E1%BB%99t+gi%E1%BA%A3i+ph%C3%A1p+truy%E1%BB%81n+d%E1%BB%AF+li%E1%BB%87u+hi%E1%BB%87u+qu%E1%BA%A3+trong+IoT+%E1%BB%A9ng+d%E1%BB%A5ng+trong+h%E1%BB%87+th%E1%BB%91ng+t%C6%B0%E1%BB%9Bi&rows=5&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title",
+        "response_snapshot_sha256": "9f53eb2a47877c96149f3534a0b10527e4dc2ba8cf13eba1ace685c685ab3e4d",
+        "outcome": "No matching work among the returned results; this limited lookup is not proof that a DOI does not exist."
+      },
+      {
+        "id": "pub-11",
+        "query_url": "https://api.crossref.org/works?query.bibliographic=X%C3%A2y+d%E1%BB%B1ng+h%E1%BB%87+th%E1%BB%91ng+h%E1%BB%A3p+t%C3%A1c+nghi%C3%AAn+c%E1%BB%A9u+th%C3%B4ng+qua+vi%E1%BB%87c+chia+s%E1%BA%BB+d%E1%BB%AF+li%E1%BB%87u+v%C3%A0+t%C3%A0i+nguy%C3%AAn+t%C3%ADnh+to%C3%A1n&rows=5&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title",
+        "response_snapshot_sha256": "4e65cd09d075d3a05607c3242a2d1211044b44b3e81622b82555ece9928d6b59",
+        "outcome": "No matching work among the returned results; this limited lookup is not proof that a DOI does not exist."
+      },
+      {
+        "id": "pub-15",
+        "query_url": "https://api.crossref.org/works?query.title=B%C3%A0i+to%C3%A1n+l%E1%BA%ADp+l%E1%BB%8Bch+Workflow+trong+m%C3%B4i+tr%C6%B0%E1%BB%9Dng+%C4%90i%E1%BB%87n+to%C3%A1n+%C4%91%C3%A1m+m%C3%A2y&query.author=Kieu&filter=from-pub-date%3A2011-01-01%2Cuntil-pub-date%3A2014-12-31&rows=5",
+        "response_snapshot_sha256": "d83d11d14424a728ec9b7d343fdfd29c4938cddb387d4161e1a9fe71140658bd",
+        "outcome": "No matching work among the returned results; this limited lookup is not proof that a DOI does not exist."
+      },
+      {
+        "id": "pub-16",
+        "query_url": "https://api.crossref.org/works?query.title=T%E1%BA%A5n+c%C3%B4ng+l%E1%BB%97+%C4%91en+v%C3%A0+gi%E1%BA%A3i+ph%C3%A1p+ch%E1%BB%91ng+l%E1%BA%A1i+t%E1%BA%A5n+c%C3%B4ng+l%E1%BB%97+%C4%91en+trong+m%E1%BA%A1ng+kh%C3%B4ng+d%C3%A2y+Mesh&filter=from-pub-date%3A2011-01-01%2Cuntil-pub-date%3A2011-12-31&rows=5",
+        "response_snapshot_sha256": "5815f317790636df4b50c5aa0d552547c0fc792a76f6c5894cf75ba998964fb8",
+        "outcome": "No matching work among the returned results; this limited lookup is not proof that a DOI does not exist."
+      }
+    ]
   }
 }

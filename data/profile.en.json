@@ -143,15 +143,15 @@
     },
     "pub-09": {
       "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
-      "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi"
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2019, Trường Đại học Thủy lợi, tr. 219–221; ISBN 978-604-82-2981-8"
     },
     "pub-10": {
       "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
-      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi"
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 184–186; ISBN 978-604-82-2548-3"
     },
     "pub-11": {
       "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
-      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi"
+      "venue": "Tuyển tập Hội nghị Khoa học thường niên năm 2018, Trường Đại học Thủy lợi, tr. 187–189; ISBN 978-604-82-2548-3"
     },
     "pub-12": {
       "title": "Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi",
@@ -171,7 +171,7 @@
     },
     "pub-16": {
       "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
-      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)"
+      "venue": "JOURNAL OF SCIENCE OF HNUE, FIT., 2011, Vol. 56, pp. 124–136"
     }
   },
   "resources": {
@@ -375,14 +375,14 @@
       "pub-06": "c754f877a08b77fd395e79fc5b9faa1b2863cd339d909d97ce6f47ff8ed1d87e",
       "pub-07": "ffc86e75a939022a6ad16f54b8d9b6ad9898ba278697c53b303c7a1a07ad26ea",
       "pub-08": "64e90661e092e63543113f341acd147ce42c62354ea7c120243af7fb7659471a",
-      "pub-09": "8e36d1d94372232f8d98993a8c6c3ce8830b6706ed0b0256a8af1a83d07be505",
-      "pub-10": "5f703246cad303c8eb7f99c945d92ac4f768b8bc9f061179f644cf460acb695d",
-      "pub-11": "bfce431b30f9ee24b58cef27c9ceff7725be0392892fb5579fb73f9e84fa65a5",
+      "pub-09": "67b44cef596ce97331dfc6d9ab6ed395b2b1d7728ca0cc38249b8840eef091fb",
+      "pub-10": "c383ecb1bc3c3f5f826a5e3ac21c70bf8f263ba164a88c76929d8f946d7a131e",
+      "pub-11": "3c23ba650b29820d55b1f477bf1faa50d3259b2102ecc4a5ffe675ca77f3d779",
       "pub-12": "d969e721acfab5a51c99f389af699c50141c98d62b0d34d96ac0d2429d0f5aa7",
       "pub-13": "d629ae2470b08eda91caf5264634bed5c6f7a48c1c04dfb2828e1c453bd2ce53",
       "pub-14": "8e809950114193a17b506846922b333530346a071f456e1b9bb8db4a6dd2aa9d",
       "pub-15": "8a10199cb57e53501afdfed59b2bd785973e87f126a4df64a3da27b76b235a30",
-      "pub-16": "0ecdec11e989cfa4bf54062c9708455a1bc6f6185e351f927c804a0ed8936938",
+      "pub-16": "d1221e279cfcfa5116daff6e7091900dc1e2aef2dc022735349f8599ffc45ad5",
       "resource-01": "f0a6d4d9dc45dbf4aff04baacb092871b80d68be564d4a1eddbf2eeb4d0a9d82",
       "resource-02": "d42f780f9c0f434edf854740026dac9843f73ec428e151d40d5c158276a8dbaa",
       "resource-03": "2ea2579d08e0682da4184ee5be7a71650c155c1e962811031119d86d9d9f4d97",
