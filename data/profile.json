@@ -1,0 +1,549 @@
+{
+  "name": "Kiều Tuấn Dũng",
+  "name_en": "Tuan-Dung Kieu",
+  "role": "Thạc sĩ · Giảng viên chính · Nghiên cứu sinh",
+  "affiliation": "Bộ môn Hệ thống thông tin, Khoa Công nghệ thông tin, Trường Đại học Thủy lợi",
+  "publications": [
+    {
+      "id": "pub-01",
+      "title": "FedWHB: Federated Learning with Weight and Hybrid Batch Normalization under Concept Drift",
+      "authors": "Tuan-Dung Kieu, Trung-Kien Tran, Thi-Lan Le, Thanh-Hai Tran",
+      "venue": "Kỷ yếu Hội thảo Quốc gia về Trí tuệ Nhân tạo 2026 (FJCAI 2026), Số 1, tr. 31 · ISBN 978-604-45-2586-0",
+      "year": "2026"
+    },
+    {
+      "id": "pub-02",
+      "title": "FedNDA: Enhancing Federated Learning with Noisy Client Detection and Robust Aggregation",
+      "authors": "Tuan-Dung Kieu, Charles Fonbonne, Trung-Kien Tran, Thi Lan Le, Hai Vu, Huu Thanh Nguyen, Thanh-Hai Tran",
+      "venue": "EAI Endorsed Transactions on Industrial Networks and Intelligent Systems, Vol. 12, No. 3 · ISSN 2410-0218",
+      "year": "2025"
+    },
+    {
+      "id": "pub-03",
+      "title": "BrainFL: Federated learning for brain diseases classification",
+      "authors": "Kieu Tuan Dung, Tran Ha Phuong, Tran Trung Kien, Le Thi Lan, Tran Thanh Hai",
+      "venue": "Journal of Military Science and Technology, Special Issue No. 9, tr. 101 · ISSN 1859-1043",
+      "year": "2025"
+    },
+    {
+      "id": "pub-04",
+      "title": "FedDC: Label Noise Correction With Dynamic Clients for Federated Learning",
+      "authors": "Thanh-Trung Giap, Tuan-Dung Kieu, Thi-Lan Le, Thanh-Hai Tran",
+      "venue": "IEEE Internet of Things Journal · ISSN 2327-4662",
+      "year": "2024"
+    },
+    {
+      "id": "pub-05",
+      "title": "Skeleton-based student activities recognition from classroom videos",
+      "authors": "Phuong-Dung Nguyen, Xuan-Vuong Le, Viet-Duc Le, Huu-Linh Nguyen, NgocTrang-Le, Tuan-Dung Kieu, Thanh-Hai Tran, Huu-Quynh Nguyen, Thi-Lan Le",
+      "venue": "Advances in ICT (ICTA 2023), Lecture Notes in Networks and Systems, vol. 848, Springer · ISBN 978-3-031-50818-9",
+      "year": "2024"
+    },
+    {
+      "id": "pub-06",
+      "title": "Cải thiện độ chính xác cho nhận dạng tiếng nói tiếng Việt trên nền tảng DeepSpeech sử dụng mô hình ngôn ngữ KenLM",
+      "authors": "",
+      "venue": "Hội thảo Quốc gia lần thứ XXIII: Một số vấn đề chọn lọc của CNTT và Truyền thông (2020)",
+      "year": "2020"
+    },
+    {
+      "id": "pub-07",
+      "title": "Nâng cao chất lượng ảnh viễn thám dựa trên phân cụm bán giám sát mờ",
+      "authors": "",
+      "venue": "Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019) · ISBN 978-604-357-201-8",
+      "year": "2019"
+    },
+    {
+      "id": "pub-08",
+      "title": "Sử dụng mô hình học máy trong hỗ trợ diễn đoán thủy lực, thủy văn trên hệ thống Bắc Hưng Hải",
+      "authors": "",
+      "venue": "Hội nghị KHCN Quốc gia lần thứ XII (FAIR 2019)",
+      "year": "2019"
+    },
+    {
+      "id": "pub-09",
+      "title": "Tích hợp công cụ hỗ trợ giảng dạy và học tập các môn lập trình vào Moodle",
+      "authors": "",
+      "venue": "Hội nghị Khoa học thường niên 2019 — Trường Đại học Thủy lợi",
+      "year": "2019"
+    },
+    {
+      "id": "pub-10",
+      "title": "Một giải pháp truyền dữ liệu hiệu quả trong IoT ứng dụng trong hệ thống tưới",
+      "authors": "",
+      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+      "year": "2018"
+    },
+    {
+      "id": "pub-11",
+      "title": "Xây dựng hệ thống hợp tác nghiên cứu thông qua việc chia sẻ dữ liệu và tài nguyên tính toán",
+      "authors": "",
+      "venue": "Hội nghị Khoa học thường niên 2018 — Trường Đại học Thủy lợi",
+      "year": "2018"
+    },
+    {
+      "id": "pub-12",
+      "title": "Giải pháp xây dựng hệ thống học tập và thi chứng chỉ tiếng Anh tại Trường Đại học Thủy lợi",
+      "authors": "",
+      "venue": "Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi",
+      "year": "2017"
+    },
+    {
+      "id": "pub-13",
+      "title": "Phát hiện các quan hệ từ dữ liệu sinh học để tái tạo mạng trao đổi chất",
+      "authors": "",
+      "venue": "Hội nghị Khoa học thường niên 2017 — Trường Đại học Thủy lợi",
+      "year": "2017"
+    },
+    {
+      "id": "pub-14",
+      "title": "Sắp xếp lịch biểu thực thi luồng công việc tại đám mây điện toán",
+      "authors": "",
+      "venue": "Hội thảo Quốc gia lần thứ XVI: Một số vấn đề chọn lọc của CNTT và Truyền thông (2013), tr. 285–290",
+      "year": "2013"
+    },
+    {
+      "id": "pub-15",
+      "title": "Bài toán lập lịch Workflow trong môi trường Điện toán đám mây",
+      "authors": "",
+      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2013)",
+      "year": "2013"
+    },
+    {
+      "id": "pub-16",
+      "title": "Tấn công lỗ đen và giải pháp chống lại tấn công lỗ đen trong mạng không dây Mesh",
+      "authors": "",
+      "venue": "Tạp chí Khoa học — Trường Đại học Sư phạm Hà Nội (2011)",
+      "year": "2011"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Giám sát tài nguyên nước mặt & cảnh báo hạn hán ĐBSCL",
+      "description": "Nghiên cứu cơ sở khoa học phục vụ giám sát tài nguyên nước mặt và cảnh báo hạn hán ở Đồng bằng sông Cửu Long trong điều kiện thiếu số liệu quan trắc ở lưu vực sông Mê Công ngoài lãnh thổ Việt Nam.",
+      "meta": "ĐỀ TÀI CẤP NHÀ NƯỚC (KC.08-34) · 2016–2020",
+      "role": "Vai trò: Thành viên · Đã nghiệm thu"
+    },
+    {
+      "title": "Ứng dụng AI dự báo lượng mưa & cảnh báo lũ quét",
+      "description": "Nghiên cứu ứng dụng trí tuệ nhân tạo dự báo lượng mưa hỗ trợ cảnh báo lũ quét cho khu vực tỉnh Lai Châu.",
+      "meta": "ĐỀ TÀI TIỀM NĂNG CẤP BỘ · 2021–2022",
+      "role": "Vai trò: Thành viên · Đã nghiệm thu"
+    },
+    {
+      "title": "Hệ thống mạng truyền thông ảo hóa chức năng mạng",
+      "description": "Nghiên cứu và xây dựng hệ thống mạng truyền thông dựa trên công nghệ ảo hóa chức năng mạng.",
+      "meta": "BỘ GIÁO DỤC VÀ ĐÀO TẠO · 2016–2018",
+      "role": "Vai trò: Thành viên · Đã nghiệm thu"
+    },
+    {
+      "title": "Bài toán lập lịch Workflow trong điện toán đám mây",
+      "description": "Nghiên cứu thuật toán và giải pháp lập lịch thực thi luồng công việc trong môi trường điện toán đám mây.",
+      "meta": "ĐỀ TÀI CẤP TRƯỜNG · 2013",
+      "role": "Vai trò: Chủ nhiệm đề tài · Đã nghiệm thu"
+    },
+    {
+      "title": "Đánh giá tình hình việc làm sinh viên Khoa CNTT",
+      "description": "Đánh giá tình hình việc làm của sinh viên Khoa CNTT sau khi tốt nghiệp — vấn đề và giải pháp nâng cao chất lượng đào tạo.",
+      "meta": "ĐỀ TÀI CẤP TRƯỜNG · 2013",
+      "role": "Vai trò: Thành viên · Đã nghiệm thu"
+    }
+  ],
+  "education": [
+    {
+      "period": "12/2023 – Nay · Nghiên cứu sinh",
+      "title": "Ngành Khoa học máy tính",
+      "institution": "Trường Công nghệ thông tin và Truyền thông — Đại học Bách khoa Hà Nội"
+    },
+    {
+      "period": "2018 · Đại học chính quy",
+      "title": "Cử nhân Sư phạm Tiếng Anh",
+      "institution": "Trường Đại học Sư phạm Hà Nội"
+    },
+    {
+      "period": "2012 · Sau đại học chính quy",
+      "title": "Thạc sĩ Công nghệ phần mềm",
+      "institution": "Trường Đại học Công nghệ — Đại học Quốc gia Hà Nội"
+    },
+    {
+      "period": "2009 · Đại học chính quy",
+      "title": "Cử nhân Công nghệ thông tin",
+      "institution": "Trường Đại học Sư phạm Hà Nội"
+    }
+  ],
+  "career": [
+    {
+      "period": "02/2017 – Nay",
+      "title": "Giảng viên (GVC) — Khoa Công nghệ thông tin",
+      "institution": "Trường Đại học Thủy lợi"
+    },
+    {
+      "period": "1/2009 – 01/2017",
+      "title": "Giảng viên — Khoa Công nghệ thông tin",
+      "institution": "Trường Đại học Sư phạm Hà Nội"
+    }
+  ],
+  "resources": [
+    {
+      "title": "EDU AI Leadership Hub",
+      "description": "Hệ sinh thái bồi dưỡng 8 buổi cho CBQL & GV 4 cấp (MN, TH, THCS, THPT), 19 phòng thực hành, 11 chặng Tác tử AI & 16 hệ thống số.",
+      "category": "gv",
+      "url": "https://ktzung.github.io/edu-ai-leadership-hub/"
+    },
+    {
+      "title": "Sổ tay số Nghệ An 2026 (NAEM2026)",
+      "description": "Nền tảng bồi dưỡng năng lực số và ứng dụng công nghệ giáo dục dành cho giáo viên THCS và THPT.",
+      "category": "gv",
+      "url": "https://ktzung.github.io/NAEM2026/"
+    },
+    {
+      "title": "Học liệu Google AI Nghệ An",
+      "description": "Học liệu thực hành AI, hệ sinh thái Google Workspace và Năng lực số cho CBQL và GV THCS.",
+      "category": "gv",
+      "url": "https://ktzung.github.io/hoc-lieu-google-ai-nghe-an/"
+    },
+    {
+      "title": "Bồi dưỡng Năng lực số THCS 2026",
+      "description": "Học liệu khóa bồi dưỡng năng lực số và sư phạm số thích ứng dành cho giáo viên THCS.",
+      "category": "gv",
+      "url": "https://ktzung.github.io/thcs-ai-nghe-an-2026/"
+    },
+    {
+      "title": "Sổ tay ứng dụng AI cho Nhà giáo",
+      "description": "Bản web tra cứu nhanh nguyên tắc an toàn, quy trình và gợi ý ứng dụng AI trong công tác giảng dạy.",
+      "category": "gv",
+      "url": "https://ktzung.github.io/so-tay-ai-nha-giao/"
+    },
+    {
+      "title": "AI for Math (48 Lab tương tác)",
+      "description": "Kho tài liệu Toán, Học máy, Thị giác máy tính, Học liên kết và Học liên tục với 48 phòng lab chạy ngay trên trình duyệt.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/ai-for-math/"
+    },
+    {
+      "title": "AILab — AI nhìn thấy từng bước",
+      "description": "14 bài học AI và Học máy nhập môn trực quan, giúp người học quan sát cơ chế vận hành của thuật toán.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/AILab/"
+    },
+    {
+      "title": "DBLab — Cơ sở dữ liệu tương tác",
+      "description": "18 bài học với sơ đồ sống và SQL Workbench chạy trực tiếp trong trình duyệt không cần cài đặt.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/DBLab/"
+    },
+    {
+      "title": "SysLab — Hệ điều hành tương tác",
+      "description": "18 bài học tiếng Việt có mô phỏng trực quan thuật toán lập lịch CPU và thay thế trang bộ nhớ.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/SysLab/"
+    },
+    {
+      "title": "NetLab — Sơ đồ gói tin sống",
+      "description": "Khóa học Mạng máy tính và Truyền thông dữ liệu bằng tiếng Việt qua mô phỏng gói tin trực quan.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/NetLab/"
+    },
+    {
+      "title": "CppLab & ScaleLab",
+      "description": "Học C/C++, Cấu trúc dữ liệu & Giải thuật (CppLab) và Thiết kế hệ thống phân tán qua sơ đồ sống (ScaleLab).",
+      "category": "cs",
+      "url": "https://ktzung.github.io/CppLab/"
+    },
+    {
+      "title": "Bí Mật Giữ Gìn (Mật mã học)",
+      "description": "Học nguyên lý mật mã học và an toàn thông tin bằng hình động minh họa tiếng Việt.",
+      "category": "cs",
+      "url": "https://ktzung.github.io/well-kept-secrets-vi/"
+    },
+    {
+      "title": "CSS Studio & JS Studio",
+      "description": "Học CSS và JavaScript/DOM trực quan qua thuộc tính, dự án mẫu, thử thách và trò chơi 30 câu tiếng Việt.",
+      "category": "web",
+      "url": "https://ktzung.github.io/css-studio/"
+    },
+    {
+      "title": "Sổ tay Bootstrap 6 & Tailwind v4",
+      "description": "Bộ tra cứu tiếng Việt (102 trang Bootstrap 6; 123 trang Tailwind CSS v4 biên dịch ngay trong trình duyệt).",
+      "category": "web",
+      "url": "https://ktzung.github.io/so-tay-tailwind-4/"
+    },
+    {
+      "title": "RepoLab & FELab (CSE122)",
+      "description": "Phòng thực hành Git và GitHub tương tác dành cho nhóm sinh viên phát triển Web HTML/CSS/JS.",
+      "category": "web",
+      "url": "https://ktzung.github.io/RepoLab/"
+    },
+    {
+      "title": "La Bàn Nghề & Course Radar",
+      "description": "Phân tích xu hướng tuyển dụng, kỹ năng CNTT cho sinh viên và từ điển 232 công ty remote-first cập nhật hàng tuần.",
+      "category": "web",
+      "url": "https://ktzung.github.io/labannghe/"
+    },
+    {
+      "title": "Sổ tay Google Antigravity",
+      "description": "Hướng dẫn làm việc với tác tử AI Google Antigravity dành cho đội ngũ nhà giáo.",
+      "category": "agent",
+      "url": "https://ktzung.github.io/so-tay-antigravity/"
+    },
+    {
+      "title": "Sổ tay Claude & ChatGPT",
+      "description": "Hướng dẫn khai thác Claude (8 chương, 10 bản mẫu tải về) và ChatGPT cho công tác giảng dạy.",
+      "category": "agent",
+      "url": "https://ktzung.github.io/so-tay-claude/"
+    },
+    {
+      "title": "Sổ tay Amazon Kiro, Quick & Qoder",
+      "description": "Bộ sách web tĩnh hướng dẫn giáo viên sử dụng Amazon Kiro (16 trang), Amazon Quick (14 trang) và Qoder.",
+      "category": "agent",
+      "url": "https://ktzung.github.io/so-tay-amazon-kiro/"
+    },
+    {
+      "title": "JS Studio",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/js-studio/"
+    },
+    {
+      "title": "Bootstrap 6",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/so-tay-bootstrap-6/"
+    },
+    {
+      "title": "Sổ tay ChatGPT",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/so-tay-chatgpt/"
+    },
+    {
+      "title": "Amazon Quick",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/so-tay-amazon-quick/"
+    },
+    {
+      "title": "Sổ tay Qoder",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/so-tay-qoder/"
+    },
+    {
+      "title": "Course Radar",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/course-radar/"
+    },
+    {
+      "title": "ScaleLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/ScaleLab/"
+    },
+    {
+      "title": "FELab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/FELab/"
+    },
+    {
+      "title": "MLLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/MLLab/"
+    },
+    {
+      "title": "MobileLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/MobileLab/"
+    },
+    {
+      "title": "DataLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/DataLab/"
+    },
+    {
+      "title": "DWLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/DWLab/"
+    },
+    {
+      "title": "ISLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/ISLab/"
+    },
+    {
+      "title": "SecLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/SecLab/"
+    },
+    {
+      "title": "SOCLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/SOCLab/"
+    },
+    {
+      "title": "CryptoLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/CryptoLab/"
+    },
+    {
+      "title": "CompilerLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/CompilerLab/"
+    },
+    {
+      "title": "ParallelLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/ParallelLab/"
+    },
+    {
+      "title": "HWLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/HWLab/"
+    },
+    {
+      "title": "SELab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/SELab/"
+    },
+    {
+      "title": "TestLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/TestLab/"
+    },
+    {
+      "title": "DevLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/DevLab/"
+    },
+    {
+      "title": "BackLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/BackLab/"
+    },
+    {
+      "title": "AutoLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/AutoLab/"
+    },
+    {
+      "title": "FrontLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/frontlab/"
+    },
+    {
+      "title": "GISLab",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/GISLab/"
+    },
+    {
+      "title": "DSS",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/DSS/"
+    },
+    {
+      "title": "ProcessMining",
+      "description": "",
+      "category": "labs",
+      "url": "https://ktzung.github.io/ProcessMining/"
+    }
+  ],
+  "teaching": [
+    {
+      "title": "Phát triển ứng dụng Web cơ bản & nâng cao",
+      "description": "Thiết kế giao diện, kiến trúc ứng dụng Web hiện đại, dịch vụ phía máy chủ và triển khai thực tế."
+    },
+    {
+      "title": "Phát triển ứng dụng đa nền tảng cho thiết bị di động",
+      "description": "Xây dựng ứng dụng chạy thống nhất trên Android, iOS với trải nghiệm người dùng tối ưu."
+    },
+    {
+      "title": "Linux và phần mềm mã nguồn mở",
+      "description": "Quản trị hệ thống Linux, công cụ dòng lệnh, quy trình phát triển và khai thác hệ sinh thái mã nguồn mở."
+    },
+    {
+      "title": "Chuyển đổi số giáo dục",
+      "description": "Quản trị trường học số, chuẩn hóa quy trình, an toàn dữ liệu cá nhân và khung năng lực số nhà giáo."
+    },
+    {
+      "title": "Ứng dụng AI trong dạy học và quản trị",
+      "description": "Khai thác trợ lý AI, kỹ năng thiết kế câu lệnh, xây dựng học liệu và công cụ số hỗ trợ giảng dạy."
+    }
+  ],
+  "original_links": [
+    "https://github.com/ktzung",
+    "https://khcn.tlu.edu.vn",
+    "https://ktzung.github.io/AILab/",
+    "https://ktzung.github.io/AutoLab/",
+    "https://ktzung.github.io/BackLab/",
+    "https://ktzung.github.io/CompilerLab/",
+    "https://ktzung.github.io/CppLab/",
+    "https://ktzung.github.io/CryptoLab/",
+    "https://ktzung.github.io/DBLab/",
+    "https://ktzung.github.io/DSS/",
+    "https://ktzung.github.io/DWLab/",
+    "https://ktzung.github.io/DataLab/",
+    "https://ktzung.github.io/DevLab/",
+    "https://ktzung.github.io/FELab/",
+    "https://ktzung.github.io/GISLab/",
+    "https://ktzung.github.io/HWLab/",
+    "https://ktzung.github.io/ISLab/",
+    "https://ktzung.github.io/MLLab/",
+    "https://ktzung.github.io/MobileLab/",
+    "https://ktzung.github.io/NAEM2026/",
+    "https://ktzung.github.io/NetLab/",
+    "https://ktzung.github.io/ParallelLab/",
+    "https://ktzung.github.io/ProcessMining/",
+    "https://ktzung.github.io/RepoLab/",
+    "https://ktzung.github.io/SELab/",
+    "https://ktzung.github.io/SOCLab/",
+    "https://ktzung.github.io/ScaleLab/",
+    "https://ktzung.github.io/SecLab/",
+    "https://ktzung.github.io/SysLab/",
+    "https://ktzung.github.io/TestLab/",
+    "https://ktzung.github.io/ai-for-math/",
+    "https://ktzung.github.io/course-radar/",
+    "https://ktzung.github.io/css-studio/",
+    "https://ktzung.github.io/edu-ai-leadership-hub/",
+    "https://ktzung.github.io/frontlab/",
+    "https://ktzung.github.io/hoc-lieu-google-ai-nghe-an/",
+    "https://ktzung.github.io/js-studio/",
+    "https://ktzung.github.io/labannghe/",
+    "https://ktzung.github.io/so-tay-ai-nha-giao/",
+    "https://ktzung.github.io/so-tay-amazon-kiro/",
+    "https://ktzung.github.io/so-tay-amazon-quick/",
+    "https://ktzung.github.io/so-tay-antigravity/",
+    "https://ktzung.github.io/so-tay-bootstrap-6/",
+    "https://ktzung.github.io/so-tay-chatgpt/",
+    "https://ktzung.github.io/so-tay-claude/",
+    "https://ktzung.github.io/so-tay-qoder/",
+    "https://ktzung.github.io/so-tay-tailwind-4/",
+    "https://ktzung.github.io/thcs-ai-nghe-an-2026/",
+    "https://ktzung.github.io/well-kept-secrets-vi/",
+    "https://orcid.org/0009-0005-2292-1876",
+    "https://scholar.google.com/citations?user=Eigw3noAAAAJ&hl=vi",
+    "https://www.researchgate.net/profile/Dung-Kieu-9",
+    "mailto:dungkt@tlu.edu.vn",
+    "mailto:kieutuandung@gmail.com",
+    "tel:0888400513"
+  ]
+}
